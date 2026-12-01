@@ -1,0 +1,303 @@
+{
+  "analysis_id": "e9c676bc54d043bfb6774001eccd5e64",
+  "generated_at": "2026-12-01T06:46:34+00:00",
+  "artifact_directory": "/opt/render/project/src/artifacts/e9c676bc54d043bfb6774001eccd5e64",
+  "files": [
+    {
+      "filename": "analysis_grid.geojson",
+      "type": "geojson",
+      "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+      "size_bytes": 98036,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/analysis_grid.geojson",
+      "metadata": {}
+    },
+    {
+      "filename": "analysis_result.json",
+      "type": "json",
+      "description": "Complete machine-readable analysis result including all statistics and artifact references.",
+      "size_bytes": 51395,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/analysis_result.json",
+      "metadata": {}
+    },
+    {
+      "filename": "analysis_statistics.json",
+      "type": "json",
+      "description": "All deterministic analytical results for this analysis, as computed by the engine.",
+      "size_bytes": 20242,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/analysis_statistics.json",
+      "metadata": {}
+    },
+    {
+      "filename": "change_detection.csv",
+      "type": "csv",
+      "description": "Per-cell change between the first and last calendar year of the record (2021-01-01 vs 2025-12-31).",
+      "size_bytes": 1277,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/change_detection.csv",
+      "metadata": {
+        "units": "index",
+        "cells_compared": 117
+      }
+    },
+    {
+      "filename": "chart_annual_trend.png",
+      "type": "chart",
+      "description": "Annual aggregation of the retrieved observations with inter-annual variability.",
+      "size_bytes": 48192,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/chart_annual_trend.png",
+      "metadata": {}
+    },
+    {
+      "filename": "chart_distribution.png",
+      "type": "chart",
+      "description": "Distribution of grid-cell mean values across the study area.",
+      "size_bytes": 47704,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/chart_distribution.png",
+      "metadata": {}
+    },
+    {
+      "filename": "chart_monthly_climatology.png",
+      "type": "chart",
+      "description": "Monthly climatology computed from the retrieved observations, with inter-annual variability.",
+      "size_bytes": 42655,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/chart_monthly_climatology.png",
+      "metadata": {}
+    },
+    {
+      "filename": "chart_timeseries.png",
+      "type": "chart",
+      "description": "Time series of NDVI for Nigeria with the least-squares trend.",
+      "size_bytes": 115972,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/chart_timeseries.png",
+      "metadata": {
+        "timestamps": 230,
+        "units": "index"
+      }
+    },
+    {
+      "filename": "derived_pixel_sample.csv",
+      "type": "csv",
+      "description": "Derived pixel sample (no valid pixels).",
+      "size_bytes": 27,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/derived_pixel_sample.csv",
+      "metadata": {
+        "rows": 1,
+        "columns": [
+          "note"
+        ]
+      }
+    },
+    {
+      "filename": "final_answer.json",
+      "type": "json",
+      "description": "Final structured analysis result, including the grounded answer and artifact references.",
+      "size_bytes": 62169,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/final_answer.json",
+      "metadata": {}
+    },
+    {
+      "filename": "grid_statistics.csv",
+      "type": "csv",
+      "description": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+      "size_bytes": 78017,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/grid_statistics.csv",
+      "metadata": {
+        "cell_value": "area mean",
+        "snapshots": [
+          "overall",
+          "period_end",
+          "period_start"
+        ]
+      }
+    },
+    {
+      "filename": "manifest.json",
+      "type": "json",
+      "description": "Complete artifact manifest for this analysis.",
+      "size_bytes": 10644,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/manifest.json",
+      "metadata": {}
+    },
+    {
+      "filename": "map_change.png",
+      "type": "map",
+      "description": "Change-detection map: NDVI difference between the last and first calendar year of the record for Nigeria.",
+      "size_bytes": 54363,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/map_change.png",
+      "metadata": {
+        "snapshot": "overall",
+        "units": "index",
+        "min": -0.0,
+        "max": 0.0,
+        "change_method": "Per grid cell, the mean of all valid observations in the first calendar year is subtracted from the mean in the last calendar year. No interpolation or gap filling is applied.",
+        "start_period": {
+          "start": "2021-01-01",
+          "end": "2021-12-31"
+        },
+        "end_period": {
+          "start": "2025-01-01",
+          "end": "2025-12-31"
+        }
+      }
+    },
+    {
+      "filename": "map_last_year.png",
+      "type": "map",
+      "description": "Map of NDVI (period_end) for Nigeria, built from the analysis grid.",
+      "size_bytes": 51731,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/map_last_year.png",
+      "metadata": {
+        "snapshot": "period_end",
+        "units": "index",
+        "min": 0.0,
+        "max": 0.0001
+      }
+    },
+    {
+      "filename": "map_mean.png",
+      "type": "map",
+      "description": "Map of NDVI (overall) for Nigeria, built from the analysis grid.",
+      "size_bytes": 52206,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/map_mean.png",
+      "metadata": {
+        "snapshot": "overall",
+        "units": "index",
+        "min": 0.0,
+        "max": 0.0001
+      }
+    },
+    {
+      "filename": "map_study_area.png",
+      "type": "map",
+      "description": "Locator map of the study area boundary and analysis grid for Nigeria.",
+      "size_bytes": 60768,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/map_study_area.png",
+      "metadata": {
+        "region": "Nigeria",
+        "grid_cells": 120
+      }
+    },
+    {
+      "filename": "original_pixel_sample.csv",
+      "type": "csv",
+      "description": "Original pixel sample (no valid pixels were sampled).",
+      "size_bytes": 27,
+      "data_class": "original",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/original_pixel_sample.csv",
+      "metadata": {
+        "rows": 1,
+        "columns": [
+          "note"
+        ]
+      }
+    },
+    {
+      "filename": "raster_composite.tif",
+      "type": "geotiff",
+      "description": "Georeferenced GeoTIFF of NDVI (VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI) for Nigeria: per-pixel mean over 2021-01-01 to 2025-12-31 at the native 500 m resolution. This is a derived composite, not a single original acquisition.",
+      "size_bytes": 18262673,
+      "data_class": "derived",
+      "media_type": "image/tiff",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/raster_composite.tif",
+      "metadata": {
+        "dataset_id": "NASA/VIIRS/002/VNP13A1",
+        "band": "NDVI",
+        "units": "index",
+        "scale_factor": 0.0001,
+        "offset": 0.0,
+        "native_resolution_m": 500.0,
+        "crs": "EPSG:4326",
+        "temporal_statistic": "mean",
+        "period": "2021-01-01..2025-12-31",
+        "complete": true,
+        "georeferenced": true,
+        "derivation": "Per-pixel mean of the quality-masked NDVI observations between 2021-01-01 and 2025-12-31. Pixel values are already converted to index using scale=0.0001 and offset=0.0; the source DNs are not stored in this raster.",
+        "resolution_preserved": true,
+        "clipped_to_study_area": true,
+        "width": 2675,
+        "height": 2143,
+        "transform": [
+          0.004491576420597608,
+          0.0,
+          2.667996393834979,
+          0.0,
+          -0.004491576420597608,
+          13.8924458689084
+        ],
+        "bounds": [
+          2.667996393834979,
+          4.266997599567727,
+          14.682963318933579,
+          13.8924458689084
+        ],
+        "pixel_size_native": [
+          0.004491576420597608,
+          0.004491576420597608
+        ],
+        "dtype": "float32",
+        "nodata": null,
+        "nodata_is_nan": true
+      }
+    },
+    {
+      "filename": "study_area.geojson",
+      "type": "geojson",
+      "description": "Study-area boundary used for Nigeria (declared offline gazetteer bounding box (not an administrative boundary)).",
+      "size_bytes": 897,
+      "data_class": "original",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/study_area.geojson",
+      "metadata": {}
+    },
+    {
+      "filename": "timeseries.csv",
+      "type": "csv",
+      "description": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+      "size_bytes": 41119,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/timeseries.csv",
+      "metadata": {
+        "rows": 230,
+        "complete": true
+      }
+    }
+  ],
+  "counts": {
+    "total": 20,
+    "original": 2,
+    "derived": 18
+  }
+}

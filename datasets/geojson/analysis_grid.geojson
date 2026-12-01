@@ -1,0 +1,5046 @@
+{
+  "type": "FeatureCollection",
+  "name": "lumens_analysis_grid",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c002",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 1168,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 4.751,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              4.27
+            ],
+            [
+              5.6725,
+              4.27
+            ],
+            [
+              5.6725,
+              5.232
+            ],
+            [
+              4.671667,
+              5.232
+            ],
+            [
+              4.671667,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c003",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 7962,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 4.751,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              4.27
+            ],
+            [
+              6.673333,
+              4.27
+            ],
+            [
+              6.673333,
+              5.232
+            ],
+            [
+              5.6725,
+              5.232
+            ],
+            [
+              5.6725,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c004",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 7225,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 4.751,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              4.27
+            ],
+            [
+              7.674167,
+              4.27
+            ],
+            [
+              7.674167,
+              5.232
+            ],
+            [
+              6.673333,
+              5.232
+            ],
+            [
+              6.673333,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c005",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 5984,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 4.751,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              4.27
+            ],
+            [
+              8.675,
+              4.27
+            ],
+            [
+              8.675,
+              5.232
+            ],
+            [
+              7.674167,
+              5.232
+            ],
+            [
+              7.674167,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c006",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 7990,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 4.751,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              4.27
+            ],
+            [
+              9.675833,
+              4.27
+            ],
+            [
+              9.675833,
+              5.232
+            ],
+            [
+              8.675,
+              5.232
+            ],
+            [
+              8.675,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c007",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 4.751,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              4.27
+            ],
+            [
+              10.676667,
+              4.27
+            ],
+            [
+              10.676667,
+              5.232
+            ],
+            [
+              9.675833,
+              5.232
+            ],
+            [
+              9.675833,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c008",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 4.751,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              4.27
+            ],
+            [
+              11.6775,
+              4.27
+            ],
+            [
+              11.6775,
+              5.232
+            ],
+            [
+              10.676667,
+              5.232
+            ],
+            [
+              10.676667,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c009",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 4.751,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              4.27
+            ],
+            [
+              12.678333,
+              4.27
+            ],
+            [
+              12.678333,
+              5.232
+            ],
+            [
+              11.6775,
+              5.232
+            ],
+            [
+              11.6775,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c010",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 4.751,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              4.27
+            ],
+            [
+              13.679167,
+              4.27
+            ],
+            [
+              13.679167,
+              5.232
+            ],
+            [
+              12.678333,
+              5.232
+            ],
+            [
+              12.678333,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r000c011",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 4.751,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              4.27
+            ],
+            [
+              14.68,
+              4.27
+            ],
+            [
+              14.68,
+              5.232
+            ],
+            [
+              13.679167,
+              5.232
+            ],
+            [
+              13.679167,
+              4.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c001",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "stddev": 0.0,
+        "pixel_count": 1,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 5.713,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              5.232
+            ],
+            [
+              4.671667,
+              5.232
+            ],
+            [
+              4.671667,
+              6.194
+            ],
+            [
+              3.670833,
+              6.194
+            ],
+            [
+              3.670833,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c002",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 5089,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 5.713,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              5.232
+            ],
+            [
+              5.6725,
+              5.232
+            ],
+            [
+              5.6725,
+              6.194
+            ],
+            [
+              4.671667,
+              6.194
+            ],
+            [
+              4.671667,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c003",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 5.713,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              5.232
+            ],
+            [
+              6.673333,
+              5.232
+            ],
+            [
+              6.673333,
+              6.194
+            ],
+            [
+              5.6725,
+              6.194
+            ],
+            [
+              5.6725,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c004",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 5.713,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              5.232
+            ],
+            [
+              7.674167,
+              5.232
+            ],
+            [
+              7.674167,
+              6.194
+            ],
+            [
+              6.673333,
+              6.194
+            ],
+            [
+              6.673333,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c005",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 5.713,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              5.232
+            ],
+            [
+              8.675,
+              5.232
+            ],
+            [
+              8.675,
+              6.194
+            ],
+            [
+              7.674167,
+              6.194
+            ],
+            [
+              7.674167,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c006",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 5.713,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              5.232
+            ],
+            [
+              9.675833,
+              5.232
+            ],
+            [
+              9.675833,
+              6.194
+            ],
+            [
+              8.675,
+              6.194
+            ],
+            [
+              8.675,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c007",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 5.713,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              5.232
+            ],
+            [
+              10.676667,
+              5.232
+            ],
+            [
+              10.676667,
+              6.194
+            ],
+            [
+              9.675833,
+              6.194
+            ],
+            [
+              9.675833,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c008",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 5.713,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              5.232
+            ],
+            [
+              11.6775,
+              5.232
+            ],
+            [
+              11.6775,
+              6.194
+            ],
+            [
+              10.676667,
+              6.194
+            ],
+            [
+              10.676667,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c009",
+        "mean": 0.0001,
+        "min": 0.0001,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 5.713,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              5.232
+            ],
+            [
+              12.678333,
+              5.232
+            ],
+            [
+              12.678333,
+              6.194
+            ],
+            [
+              11.6775,
+              6.194
+            ],
+            [
+              11.6775,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c010",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 5.713,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              5.232
+            ],
+            [
+              13.679167,
+              5.232
+            ],
+            [
+              13.679167,
+              6.194
+            ],
+            [
+              12.678333,
+              6.194
+            ],
+            [
+              12.678333,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r001c011",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 5.713,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              5.232
+            ],
+            [
+              14.68,
+              5.232
+            ],
+            [
+              14.68,
+              6.194
+            ],
+            [
+              13.679167,
+              6.194
+            ],
+            [
+              13.679167,
+              5.232
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c000",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 6625,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 6.675,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              6.194
+            ],
+            [
+              3.670833,
+              6.194
+            ],
+            [
+              3.670833,
+              7.156
+            ],
+            [
+              2.67,
+              7.156
+            ],
+            [
+              2.67,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c001",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 6858,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 6.675,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              6.194
+            ],
+            [
+              4.671667,
+              6.194
+            ],
+            [
+              4.671667,
+              7.156
+            ],
+            [
+              3.670833,
+              7.156
+            ],
+            [
+              3.670833,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c002",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 6.675,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              6.194
+            ],
+            [
+              5.6725,
+              6.194
+            ],
+            [
+              5.6725,
+              7.156
+            ],
+            [
+              4.671667,
+              7.156
+            ],
+            [
+              4.671667,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c003",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 6.675,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              6.194
+            ],
+            [
+              6.673333,
+              6.194
+            ],
+            [
+              6.673333,
+              7.156
+            ],
+            [
+              5.6725,
+              7.156
+            ],
+            [
+              5.6725,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c004",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 6.675,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              6.194
+            ],
+            [
+              7.674167,
+              6.194
+            ],
+            [
+              7.674167,
+              7.156
+            ],
+            [
+              6.673333,
+              7.156
+            ],
+            [
+              6.673333,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c005",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 6.675,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              6.194
+            ],
+            [
+              8.675,
+              6.194
+            ],
+            [
+              8.675,
+              7.156
+            ],
+            [
+              7.674167,
+              7.156
+            ],
+            [
+              7.674167,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c006",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 6.675,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              6.194
+            ],
+            [
+              9.675833,
+              6.194
+            ],
+            [
+              9.675833,
+              7.156
+            ],
+            [
+              8.675,
+              7.156
+            ],
+            [
+              8.675,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c007",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 6.675,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              6.194
+            ],
+            [
+              10.676667,
+              6.194
+            ],
+            [
+              10.676667,
+              7.156
+            ],
+            [
+              9.675833,
+              7.156
+            ],
+            [
+              9.675833,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c008",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 6.675,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              6.194
+            ],
+            [
+              11.6775,
+              6.194
+            ],
+            [
+              11.6775,
+              7.156
+            ],
+            [
+              10.676667,
+              7.156
+            ],
+            [
+              10.676667,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c009",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 6.675,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              6.194
+            ],
+            [
+              12.678333,
+              6.194
+            ],
+            [
+              12.678333,
+              7.156
+            ],
+            [
+              11.6775,
+              7.156
+            ],
+            [
+              11.6775,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c010",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8638,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 6.675,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              6.194
+            ],
+            [
+              13.679167,
+              6.194
+            ],
+            [
+              13.679167,
+              7.156
+            ],
+            [
+              12.678333,
+              7.156
+            ],
+            [
+              12.678333,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r002c011",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 6.675,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              6.194
+            ],
+            [
+              14.68,
+              6.194
+            ],
+            [
+              14.68,
+              7.156
+            ],
+            [
+              13.679167,
+              7.156
+            ],
+            [
+              13.679167,
+              6.194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c000",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 7.637,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              7.156
+            ],
+            [
+              3.670833,
+              7.156
+            ],
+            [
+              3.670833,
+              8.118
+            ],
+            [
+              2.67,
+              8.118
+            ],
+            [
+              2.67,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c001",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 7.637,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              7.156
+            ],
+            [
+              4.671667,
+              7.156
+            ],
+            [
+              4.671667,
+              8.118
+            ],
+            [
+              3.670833,
+              8.118
+            ],
+            [
+              3.670833,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c002",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 7.637,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              7.156
+            ],
+            [
+              5.6725,
+              7.156
+            ],
+            [
+              5.6725,
+              8.118
+            ],
+            [
+              4.671667,
+              8.118
+            ],
+            [
+              4.671667,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c003",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 7.637,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              7.156
+            ],
+            [
+              6.673333,
+              7.156
+            ],
+            [
+              6.673333,
+              8.118
+            ],
+            [
+              5.6725,
+              8.118
+            ],
+            [
+              5.6725,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c004",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 7.637,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              7.156
+            ],
+            [
+              7.674167,
+              7.156
+            ],
+            [
+              7.674167,
+              8.118
+            ],
+            [
+              6.673333,
+              8.118
+            ],
+            [
+              6.673333,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c005",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 7.637,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              7.156
+            ],
+            [
+              8.675,
+              7.156
+            ],
+            [
+              8.675,
+              8.118
+            ],
+            [
+              7.674167,
+              8.118
+            ],
+            [
+              7.674167,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c006",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 7.637,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              7.156
+            ],
+            [
+              9.675833,
+              7.156
+            ],
+            [
+              9.675833,
+              8.118
+            ],
+            [
+              8.675,
+              8.118
+            ],
+            [
+              8.675,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c007",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 7.637,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              7.156
+            ],
+            [
+              10.676667,
+              7.156
+            ],
+            [
+              10.676667,
+              8.118
+            ],
+            [
+              9.675833,
+              8.118
+            ],
+            [
+              9.675833,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c008",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 7.637,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              7.156
+            ],
+            [
+              11.6775,
+              7.156
+            ],
+            [
+              11.6775,
+              8.118
+            ],
+            [
+              10.676667,
+              8.118
+            ],
+            [
+              10.676667,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c009",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 7.637,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              7.156
+            ],
+            [
+              12.678333,
+              7.156
+            ],
+            [
+              12.678333,
+              8.118
+            ],
+            [
+              11.6775,
+              8.118
+            ],
+            [
+              11.6775,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c010",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 7.637,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              7.156
+            ],
+            [
+              13.679167,
+              7.156
+            ],
+            [
+              13.679167,
+              8.118
+            ],
+            [
+              12.678333,
+              8.118
+            ],
+            [
+              12.678333,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r003c011",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 7.637,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              7.156
+            ],
+            [
+              14.68,
+              7.156
+            ],
+            [
+              14.68,
+              8.118
+            ],
+            [
+              13.679167,
+              8.118
+            ],
+            [
+              13.679167,
+              7.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c000",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8740,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 8.599,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              8.118
+            ],
+            [
+              3.670833,
+              8.118
+            ],
+            [
+              3.670833,
+              9.08
+            ],
+            [
+              2.67,
+              9.08
+            ],
+            [
+              2.67,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c001",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8648,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 8.599,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              8.118
+            ],
+            [
+              4.671667,
+              8.118
+            ],
+            [
+              4.671667,
+              9.08
+            ],
+            [
+              3.670833,
+              9.08
+            ],
+            [
+              3.670833,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c002",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8740,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 8.599,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              8.118
+            ],
+            [
+              5.6725,
+              8.118
+            ],
+            [
+              5.6725,
+              9.08
+            ],
+            [
+              4.671667,
+              9.08
+            ],
+            [
+              4.671667,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c003",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8740,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 8.599,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              8.118
+            ],
+            [
+              6.673333,
+              8.118
+            ],
+            [
+              6.673333,
+              9.08
+            ],
+            [
+              5.6725,
+              9.08
+            ],
+            [
+              5.6725,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c004",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8740,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 8.599,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              8.118
+            ],
+            [
+              7.674167,
+              8.118
+            ],
+            [
+              7.674167,
+              9.08
+            ],
+            [
+              6.673333,
+              9.08
+            ],
+            [
+              6.673333,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c005",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8740,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 8.599,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              8.118
+            ],
+            [
+              8.675,
+              8.118
+            ],
+            [
+              8.675,
+              9.08
+            ],
+            [
+              7.674167,
+              9.08
+            ],
+            [
+              7.674167,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c006",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8648,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 8.599,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              8.118
+            ],
+            [
+              9.675833,
+              8.118
+            ],
+            [
+              9.675833,
+              9.08
+            ],
+            [
+              8.675,
+              9.08
+            ],
+            [
+              8.675,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c007",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8740,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 8.599,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              8.118
+            ],
+            [
+              10.676667,
+              8.118
+            ],
+            [
+              10.676667,
+              9.08
+            ],
+            [
+              9.675833,
+              9.08
+            ],
+            [
+              9.675833,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c008",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8740,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 8.599,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              8.118
+            ],
+            [
+              11.6775,
+              8.118
+            ],
+            [
+              11.6775,
+              9.08
+            ],
+            [
+              10.676667,
+              9.08
+            ],
+            [
+              10.676667,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c009",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8740,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 8.599,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              8.118
+            ],
+            [
+              12.678333,
+              8.118
+            ],
+            [
+              12.678333,
+              9.08
+            ],
+            [
+              11.6775,
+              9.08
+            ],
+            [
+              11.6775,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c010",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8740,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 8.599,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              8.118
+            ],
+            [
+              13.679167,
+              8.118
+            ],
+            [
+              13.679167,
+              9.08
+            ],
+            [
+              12.678333,
+              9.08
+            ],
+            [
+              12.678333,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r004c011",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8590,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 8.599,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              8.118
+            ],
+            [
+              14.68,
+              8.118
+            ],
+            [
+              14.68,
+              9.08
+            ],
+            [
+              13.679167,
+              9.08
+            ],
+            [
+              13.679167,
+              8.118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c000",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 9.561,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              9.08
+            ],
+            [
+              3.670833,
+              9.08
+            ],
+            [
+              3.670833,
+              10.042
+            ],
+            [
+              2.67,
+              10.042
+            ],
+            [
+              2.67,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c001",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8553,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 9.561,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              9.08
+            ],
+            [
+              4.671667,
+              9.08
+            ],
+            [
+              4.671667,
+              10.042
+            ],
+            [
+              3.670833,
+              10.042
+            ],
+            [
+              3.670833,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c002",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8638,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 9.561,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              9.08
+            ],
+            [
+              5.6725,
+              9.08
+            ],
+            [
+              5.6725,
+              10.042
+            ],
+            [
+              4.671667,
+              10.042
+            ],
+            [
+              4.671667,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c003",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 9.561,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              9.08
+            ],
+            [
+              6.673333,
+              9.08
+            ],
+            [
+              6.673333,
+              10.042
+            ],
+            [
+              5.6725,
+              10.042
+            ],
+            [
+              5.6725,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c004",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8623,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 9.561,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              9.08
+            ],
+            [
+              7.674167,
+              9.08
+            ],
+            [
+              7.674167,
+              10.042
+            ],
+            [
+              6.673333,
+              10.042
+            ],
+            [
+              6.673333,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c005",
+        "mean": 0.0001,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 9.561,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              9.08
+            ],
+            [
+              8.675,
+              9.08
+            ],
+            [
+              8.675,
+              10.042
+            ],
+            [
+              7.674167,
+              10.042
+            ],
+            [
+              7.674167,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c006",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 9.561,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              9.08
+            ],
+            [
+              9.675833,
+              9.08
+            ],
+            [
+              9.675833,
+              10.042
+            ],
+            [
+              8.675,
+              10.042
+            ],
+            [
+              8.675,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c007",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 9.561,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              9.08
+            ],
+            [
+              10.676667,
+              9.08
+            ],
+            [
+              10.676667,
+              10.042
+            ],
+            [
+              9.675833,
+              10.042
+            ],
+            [
+              9.675833,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c008",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 9.561,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              9.08
+            ],
+            [
+              11.6775,
+              9.08
+            ],
+            [
+              11.6775,
+              10.042
+            ],
+            [
+              10.676667,
+              10.042
+            ],
+            [
+              10.676667,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c009",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8643,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 9.561,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              9.08
+            ],
+            [
+              12.678333,
+              9.08
+            ],
+            [
+              12.678333,
+              10.042
+            ],
+            [
+              11.6775,
+              10.042
+            ],
+            [
+              11.6775,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c010",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 9.561,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              9.08
+            ],
+            [
+              13.679167,
+              9.08
+            ],
+            [
+              13.679167,
+              10.042
+            ],
+            [
+              12.678333,
+              10.042
+            ],
+            [
+              12.678333,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r005c011",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8551,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 9.561,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              9.08
+            ],
+            [
+              14.68,
+              9.08
+            ],
+            [
+              14.68,
+              10.042
+            ],
+            [
+              13.679167,
+              10.042
+            ],
+            [
+              13.679167,
+              9.08
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c000",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 10.523,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              10.042
+            ],
+            [
+              3.670833,
+              10.042
+            ],
+            [
+              3.670833,
+              11.004
+            ],
+            [
+              2.67,
+              11.004
+            ],
+            [
+              2.67,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c001",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8211,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 10.523,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              10.042
+            ],
+            [
+              4.671667,
+              10.042
+            ],
+            [
+              4.671667,
+              11.004
+            ],
+            [
+              3.670833,
+              11.004
+            ],
+            [
+              3.670833,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c002",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 10.523,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              10.042
+            ],
+            [
+              5.6725,
+              10.042
+            ],
+            [
+              5.6725,
+              11.004
+            ],
+            [
+              4.671667,
+              11.004
+            ],
+            [
+              4.671667,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c003",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 10.523,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              10.042
+            ],
+            [
+              6.673333,
+              10.042
+            ],
+            [
+              6.673333,
+              11.004
+            ],
+            [
+              5.6725,
+              11.004
+            ],
+            [
+              5.6725,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c004",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 10.523,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              10.042
+            ],
+            [
+              7.674167,
+              10.042
+            ],
+            [
+              7.674167,
+              11.004
+            ],
+            [
+              6.673333,
+              11.004
+            ],
+            [
+              6.673333,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c005",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 10.523,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              10.042
+            ],
+            [
+              8.675,
+              10.042
+            ],
+            [
+              8.675,
+              11.004
+            ],
+            [
+              7.674167,
+              11.004
+            ],
+            [
+              7.674167,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c006",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 10.523,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              10.042
+            ],
+            [
+              9.675833,
+              10.042
+            ],
+            [
+              9.675833,
+              11.004
+            ],
+            [
+              8.675,
+              11.004
+            ],
+            [
+              8.675,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c007",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 10.523,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              10.042
+            ],
+            [
+              10.676667,
+              10.042
+            ],
+            [
+              10.676667,
+              11.004
+            ],
+            [
+              9.675833,
+              11.004
+            ],
+            [
+              9.675833,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c008",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8640,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 10.523,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              10.042
+            ],
+            [
+              11.6775,
+              10.042
+            ],
+            [
+              11.6775,
+              11.004
+            ],
+            [
+              10.676667,
+              11.004
+            ],
+            [
+              10.676667,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c009",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 10.523,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              10.042
+            ],
+            [
+              12.678333,
+              10.042
+            ],
+            [
+              12.678333,
+              11.004
+            ],
+            [
+              11.6775,
+              11.004
+            ],
+            [
+              11.6775,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c010",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 10.523,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              10.042
+            ],
+            [
+              13.679167,
+              10.042
+            ],
+            [
+              13.679167,
+              11.004
+            ],
+            [
+              12.678333,
+              11.004
+            ],
+            [
+              12.678333,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r006c011",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 10.523,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              10.042
+            ],
+            [
+              14.68,
+              10.042
+            ],
+            [
+              14.68,
+              11.004
+            ],
+            [
+              13.679167,
+              11.004
+            ],
+            [
+              13.679167,
+              10.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c000",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 11.485,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              11.004
+            ],
+            [
+              3.670833,
+              11.004
+            ],
+            [
+              3.670833,
+              11.966
+            ],
+            [
+              2.67,
+              11.966
+            ],
+            [
+              2.67,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c001",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 11.485,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              11.004
+            ],
+            [
+              4.671667,
+              11.004
+            ],
+            [
+              4.671667,
+              11.966
+            ],
+            [
+              3.670833,
+              11.966
+            ],
+            [
+              3.670833,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c002",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 11.485,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              11.004
+            ],
+            [
+              5.6725,
+              11.004
+            ],
+            [
+              5.6725,
+              11.966
+            ],
+            [
+              4.671667,
+              11.966
+            ],
+            [
+              4.671667,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c003",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 11.485,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              11.004
+            ],
+            [
+              6.673333,
+              11.004
+            ],
+            [
+              6.673333,
+              11.966
+            ],
+            [
+              5.6725,
+              11.966
+            ],
+            [
+              5.6725,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c004",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 11.485,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              11.004
+            ],
+            [
+              7.674167,
+              11.004
+            ],
+            [
+              7.674167,
+              11.966
+            ],
+            [
+              6.673333,
+              11.966
+            ],
+            [
+              6.673333,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c005",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8623,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 11.485,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              11.004
+            ],
+            [
+              8.675,
+              11.004
+            ],
+            [
+              8.675,
+              11.966
+            ],
+            [
+              7.674167,
+              11.966
+            ],
+            [
+              7.674167,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c006",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 11.485,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              11.004
+            ],
+            [
+              9.675833,
+              11.004
+            ],
+            [
+              9.675833,
+              11.966
+            ],
+            [
+              8.675,
+              11.966
+            ],
+            [
+              8.675,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c007",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 11.485,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              11.004
+            ],
+            [
+              10.676667,
+              11.004
+            ],
+            [
+              10.676667,
+              11.966
+            ],
+            [
+              9.675833,
+              11.966
+            ],
+            [
+              9.675833,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c008",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 11.485,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              11.004
+            ],
+            [
+              11.6775,
+              11.004
+            ],
+            [
+              11.6775,
+              11.966
+            ],
+            [
+              10.676667,
+              11.966
+            ],
+            [
+              10.676667,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c009",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 11.485,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              11.004
+            ],
+            [
+              12.678333,
+              11.004
+            ],
+            [
+              12.678333,
+              11.966
+            ],
+            [
+              11.6775,
+              11.966
+            ],
+            [
+              11.6775,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c010",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 11.485,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              11.004
+            ],
+            [
+              13.679167,
+              11.004
+            ],
+            [
+              13.679167,
+              11.966
+            ],
+            [
+              12.678333,
+              11.966
+            ],
+            [
+              12.678333,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r007c011",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 11.485,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              11.004
+            ],
+            [
+              14.68,
+              11.004
+            ],
+            [
+              14.68,
+              11.966
+            ],
+            [
+              13.679167,
+              11.966
+            ],
+            [
+              13.679167,
+              11.004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c000",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 12.447,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              11.966
+            ],
+            [
+              3.670833,
+              11.966
+            ],
+            [
+              3.670833,
+              12.928
+            ],
+            [
+              2.67,
+              12.928
+            ],
+            [
+              2.67,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c001",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 12.447,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              11.966
+            ],
+            [
+              4.671667,
+              11.966
+            ],
+            [
+              4.671667,
+              12.928
+            ],
+            [
+              3.670833,
+              12.928
+            ],
+            [
+              3.670833,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c002",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 12.447,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              11.966
+            ],
+            [
+              5.6725,
+              11.966
+            ],
+            [
+              5.6725,
+              12.928
+            ],
+            [
+              4.671667,
+              12.928
+            ],
+            [
+              4.671667,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c003",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 12.447,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              11.966
+            ],
+            [
+              6.673333,
+              11.966
+            ],
+            [
+              6.673333,
+              12.928
+            ],
+            [
+              5.6725,
+              12.928
+            ],
+            [
+              5.6725,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c004",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 12.447,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              11.966
+            ],
+            [
+              7.674167,
+              11.966
+            ],
+            [
+              7.674167,
+              12.928
+            ],
+            [
+              6.673333,
+              12.928
+            ],
+            [
+              6.673333,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c005",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 12.447,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              11.966
+            ],
+            [
+              8.675,
+              11.966
+            ],
+            [
+              8.675,
+              12.928
+            ],
+            [
+              7.674167,
+              12.928
+            ],
+            [
+              7.674167,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c006",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 12.447,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              11.966
+            ],
+            [
+              9.675833,
+              11.966
+            ],
+            [
+              9.675833,
+              12.928
+            ],
+            [
+              8.675,
+              12.928
+            ],
+            [
+              8.675,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c007",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 12.447,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              11.966
+            ],
+            [
+              10.676667,
+              11.966
+            ],
+            [
+              10.676667,
+              12.928
+            ],
+            [
+              9.675833,
+              12.928
+            ],
+            [
+              9.675833,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c008",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 12.447,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              11.966
+            ],
+            [
+              11.6775,
+              11.966
+            ],
+            [
+              11.6775,
+              12.928
+            ],
+            [
+              10.676667,
+              12.928
+            ],
+            [
+              10.676667,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c009",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 12.447,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              11.966
+            ],
+            [
+              12.678333,
+              11.966
+            ],
+            [
+              12.678333,
+              12.928
+            ],
+            [
+              11.6775,
+              12.928
+            ],
+            [
+              11.6775,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c010",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 12.447,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              11.966
+            ],
+            [
+              13.679167,
+              11.966
+            ],
+            [
+              13.679167,
+              12.928
+            ],
+            [
+              12.678333,
+              12.928
+            ],
+            [
+              12.678333,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r008c011",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8548,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 12.447,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              11.966
+            ],
+            [
+              14.68,
+              11.966
+            ],
+            [
+              14.68,
+              12.928
+            ],
+            [
+              13.679167,
+              12.928
+            ],
+            [
+              13.679167,
+              11.966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c000",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 13.409,
+        "longitude": 3.170417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.67,
+              12.928
+            ],
+            [
+              3.670833,
+              12.928
+            ],
+            [
+              3.670833,
+              13.89
+            ],
+            [
+              2.67,
+              13.89
+            ],
+            [
+              2.67,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c001",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 13.409,
+        "longitude": 4.17125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.670833,
+              12.928
+            ],
+            [
+              4.671667,
+              12.928
+            ],
+            [
+              4.671667,
+              13.89
+            ],
+            [
+              3.670833,
+              13.89
+            ],
+            [
+              3.670833,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c002",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 13.409,
+        "longitude": 5.172083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.671667,
+              12.928
+            ],
+            [
+              5.6725,
+              12.928
+            ],
+            [
+              5.6725,
+              13.89
+            ],
+            [
+              4.671667,
+              13.89
+            ],
+            [
+              4.671667,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c003",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8635,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 13.409,
+        "longitude": 6.172917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.6725,
+              12.928
+            ],
+            [
+              6.673333,
+              12.928
+            ],
+            [
+              6.673333,
+              13.89
+            ],
+            [
+              5.6725,
+              13.89
+            ],
+            [
+              5.6725,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c004",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 13.409,
+        "longitude": 7.17375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.673333,
+              12.928
+            ],
+            [
+              7.674167,
+              12.928
+            ],
+            [
+              7.674167,
+              13.89
+            ],
+            [
+              6.673333,
+              13.89
+            ],
+            [
+              6.673333,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c005",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 13.409,
+        "longitude": 8.174583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.674167,
+              12.928
+            ],
+            [
+              8.675,
+              12.928
+            ],
+            [
+              8.675,
+              13.89
+            ],
+            [
+              7.674167,
+              13.89
+            ],
+            [
+              7.674167,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c006",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "stddev": 0.0,
+        "pixel_count": 8554,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 13.409,
+        "longitude": 9.175417
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.675,
+              12.928
+            ],
+            [
+              9.675833,
+              12.928
+            ],
+            [
+              9.675833,
+              13.89
+            ],
+            [
+              8.675,
+              13.89
+            ],
+            [
+              8.675,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c007",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 13.409,
+        "longitude": 10.17625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.675833,
+              12.928
+            ],
+            [
+              10.676667,
+              12.928
+            ],
+            [
+              10.676667,
+              13.89
+            ],
+            [
+              9.675833,
+              13.89
+            ],
+            [
+              9.675833,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c008",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 13.409,
+        "longitude": 11.177083
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.676667,
+              12.928
+            ],
+            [
+              11.6775,
+              12.928
+            ],
+            [
+              11.6775,
+              13.89
+            ],
+            [
+              10.676667,
+              13.89
+            ],
+            [
+              10.676667,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c009",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 13.409,
+        "longitude": 12.177917
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.6775,
+              12.928
+            ],
+            [
+              12.678333,
+              12.928
+            ],
+            [
+              12.678333,
+              13.89
+            ],
+            [
+              11.6775,
+              13.89
+            ],
+            [
+              11.6775,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c010",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8645,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 13.409,
+        "longitude": 13.17875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.678333,
+              12.928
+            ],
+            [
+              13.679167,
+              12.928
+            ],
+            [
+              13.679167,
+              13.89
+            ],
+            [
+              12.678333,
+              13.89
+            ],
+            [
+              12.678333,
+              12.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "r009c011",
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stddev": 0.0,
+        "pixel_count": 8173,
+        "units": "index",
+        "dataset": "viirs_ndvi",
+        "band": "NDVI",
+        "latitude": 13.409,
+        "longitude": 14.179583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.679167,
+              12.928
+            ],
+            [
+              14.68,
+              12.928
+            ],
+            [
+              14.68,
+              13.89
+            ],
+            [
+              13.679167,
+              13.89
+            ],
+            [
+              13.679167,
+              12.928
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "metadata": {
+    "dataset": "NASA/VIIRS/002/VNP13A1",
+    "band": "NDVI",
+    "units": "index",
+    "grid_cells": 117,
+    "snapshot": "overall",
+    "period": "2021-01-01..2025-12-31",
+    "note": "Polygon values are area means of valid pixels within each cell at the product's native resolution; they are not resampled rasters."
+  }
+}

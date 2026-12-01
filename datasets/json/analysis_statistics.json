@@ -1,0 +1,736 @@
+{
+  "statistics": {
+    "units": "index",
+    "dataset": "viirs_ndvi",
+    "band": "NDVI",
+    "temporal": {
+      "description": "Statistics over the area-mean time series (one value per observation timestamp).",
+      "count": 230.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0001,
+      "range": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "p75": 0.0001,
+      "p95": 0.0001,
+      "iqr": 0.0,
+      "skewness": 0.0538,
+      "standard_error": 0.0,
+      "mean_ci95": [
+        0.0,
+        0.0001
+      ],
+      "first_timestamp": "2021-01-01",
+      "last_timestamp": "2025-12-27",
+      "timestamps": 230,
+      "total_pixels_observed": 211014730
+    },
+    "spatial": {
+      "description": "Statistics over the analysis grid: one mean value per grid cell for the overall period.",
+      "grid_cells_reported": 117,
+      "count": 117.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0001,
+      "range": 0.0001,
+      "p05": 0.0,
+      "p25": 0.0,
+      "p75": 0.0001,
+      "p95": 0.0001,
+      "iqr": 0.0,
+      "skewness": 0.1293,
+      "standard_error": 0.0,
+      "mean_ci95": [
+        0.0,
+        0.0001
+      ],
+      "cell_size_km": 108.345,
+      "coverage": {
+        "grid_cells_total": 120,
+        "grid_cells_with_valid_data": 117,
+        "fraction_with_valid_data": 0.975,
+        "note": "Grid cells without valid data (cloud, quality flags, outside the product footprint) are excluded from statistics rather than filled."
+      }
+    }
+  },
+  "trend": {
+    "available": true,
+    "units": "index",
+    "observations": 230,
+    "mann_kendall": {
+      "available": true,
+      "test": "Mann-Kendall trend test, two-sided, with tie and lag-1 autocorrelation correction",
+      "n": 230,
+      "s_statistic": 2305.0,
+      "tau": 0.08752610594266186,
+      "z": 0.9328484574076885,
+      "p_value": 0.35089821778291946,
+      "variance_s": 1360641.6666666667,
+      "variance_s_autocorrelation_corrected": 6100181.461147615,
+      "lag1_autocorrelation": 0.6437181176578898,
+      "direction": "increasing",
+      "verdict": "not statistically significant at the 95% level (p >= 0.05)",
+      "significant_at_95": false,
+      "significant_at_99": false
+    },
+    "trend_method": "mann_kendall_on_harmonic_residuals",
+    "seasonality": {
+      "handled": true,
+      "method": "Least-squares fit of annual and semi-annual harmonics (intercept plus cos/sin at 1 and 2 cycles per year); residuals retain the trend and are tested separately.",
+      "annual_amplitude": 1.3805896773934417e-05,
+      "semiannual_amplitude": 2.0949591694799296e-06,
+      "variance_explained_by_seasonality": 0.9648028111124062,
+      "note": "The record is sub-annual, so the annual and semi-annual harmonics were fitted and removed. The Mann-Kendall test and Sen's slope are computed on the residuals, so they describe the long-term change rather than the seasonal cycle."
+    },
+    "unseasonal_mann_kendall": {
+      "available": true,
+      "test": "Mann-Kendall trend test, two-sided, with tie and lag-1 autocorrelation correction",
+      "n": 230,
+      "s_statistic": 3103.0,
+      "tau": 0.1178279855705335,
+      "z": 0.3727537812598419,
+      "p_value": 0.709331704780308,
+      "variance_s": 1360641.6666666667,
+      "variance_s_autocorrelation_corrected": 69253140.33494598,
+      "lag1_autocorrelation": 0.9758866361650442,
+      "direction": "increasing",
+      "verdict": "not statistically significant at the 95% level (p >= 0.05)",
+      "significant_at_95": false,
+      "significant_at_99": false,
+      "note": "Reported for comparison only. This test was run on the raw seasonal series, so a non-significant result here does not contradict the seasonal analysis."
+    },
+    "sens_slope": {
+      "available": true,
+      "estimator": "Sen's slope (median of pairwise slopes)",
+      "slope_per_step": 1.4192991947273554e-07,
+      "slope_per_year": 1.4192991947273554e-07,
+      "slope_ci95_per_step": [
+        1.6297492816993667e-09,
+        2.8451089635447055e-07
+      ],
+      "slope_ci95_per_year": [
+        1.6297492816993667e-09,
+        2.8451089635447055e-07
+      ],
+      "time_axis": "decimal years",
+      "n": 230,
+      "basis": "seasonally adjusted residuals",
+      "units": "index/year",
+      "note": "Absolute change is measured on the seasonally adjusted series; add the seasonal climatology back for absolute values."
+    },
+    "linear_trend": {
+      "available": true,
+      "method": "ordinary least squares of the observation value against decimal year",
+      "slope_per_year": 1.0923026319596602e-06,
+      "intercept": -0.0021611185288530114,
+      "units": "index/year",
+      "n": 230,
+      "r_squared": 0.024637145272108363,
+      "std_error_per_year": 4.5515935204498437e-07,
+      "p_value": 0.016402927338163065,
+      "slope_ci95_per_year": [
+        1.9544608741719609e-07,
+        1.989159176502124e-06
+      ],
+      "note": "The linear trend assumes independent residuals; it is reported alongside the non-parametric tests."
+    },
+    "change_point": {
+      "available": true,
+      "test": "Pettitt change-point test (non-parametric, rank based)",
+      "change_index": 109,
+      "change_point": "2023-05-17",
+      "u_statistic": -1462.0,
+      "p_value": 0.700232459919958,
+      "significant_at_95": false,
+      "mean_before": 4.71646645218388e-05,
+      "mean_after": 5.096605118343579e-05,
+      "verdict": "no significant change point detected at the 95% level"
+    },
+    "annual_means": [
+      {
+        "year": 2021,
+        "mean": 4.8882972735508194e-05,
+        "median": 4.864462378369599e-05,
+        "std": 1.0138761443125182e-05,
+        "min": 3.344597855784627e-05,
+        "max": 6.405513535363083e-05,
+        "count": 46,
+        "months_observed": 12
+      },
+      {
+        "year": 2022,
+        "mean": 4.817158189954226e-05,
+        "median": 4.887679552169889e-05,
+        "std": 1.0377458728218172e-05,
+        "min": 3.0642899139080684e-05,
+        "max": 6.444501570061238e-05,
+        "count": 46,
+        "months_observed": 12
+      },
+      {
+        "year": 2023,
+        "mean": 5.015045493002412e-05,
+        "median": 4.966459841829533e-05,
+        "std": 9.924561435498e-06,
+        "min": 3.4146773298602935e-05,
+        "max": 6.476659291342828e-05,
+        "count": 46,
+        "months_observed": 12
+      },
+      {
+        "year": 2024,
+        "mean": 4.9132798998045084e-05,
+        "median": 4.826819823868795e-05,
+        "std": 1.0471639455121595e-05,
+        "min": 3.291053996136278e-05,
+        "max": 6.51830638442261e-05,
+        "count": 46,
+        "months_observed": 12
+      },
+      {
+        "year": 2025,
+        "mean": 4.940217490241428e-05,
+        "median": 4.8718172703826206e-05,
+        "std": 9.756590931036722e-06,
+        "min": 3.592702013204808e-05,
+        "max": 6.458028345247484e-05,
+        "count": 46,
+        "months_observed": 12
+      }
+    ],
+    "assumptions": [
+      "Mann-Kendall tests a monotonic trend without assuming normality.",
+      "The variance is corrected for ties and for lag-1 autocorrelation.",
+      "Sen's slope is the median of pairwise slopes and is robust to outliers.",
+      "Ordinary least squares is reported for interpretability, not as the primary test.",
+      "The sampling interval is 16 days; serial correlation is expected and is accounted for."
+    ],
+    "first_vs_last_year": {
+      "first_year": 2021,
+      "first_year_mean": 0.0,
+      "last_year": 2025,
+      "last_year_mean": 0.0,
+      "absolute_change": 0.0,
+      "years_apart": 4,
+      "units": "index"
+    }
+  },
+  "change": {
+    "available": true,
+    "method": "Per grid cell, the mean of all valid observations in the first calendar year is subtracted from the mean in the last calendar year. No interpolation or gap filling is applied.",
+    "units": "index",
+    "start_period": {
+      "start": "2021-01-01",
+      "end": "2021-12-31"
+    },
+    "end_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "cells_compared": 117,
+    "cells_increasing": 76,
+    "cells_decreasing": 41,
+    "summary": {
+      "count": 117.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "std": 0.0,
+      "min": -0.0,
+      "max": 0.0,
+      "range": 0.0,
+      "p05": -0.0,
+      "p25": -0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "iqr": 0.0,
+      "skewness": -2.1187,
+      "standard_error": 0.0
+    },
+    "largest_increases": [
+      {
+        "cell_id": "r000c004",
+        "latitude": 4.751,
+        "longitude": 7.17375,
+        "start_value": 0.0001,
+        "end_value": 0.0001,
+        "change": 0.0,
+        "percent_change": 12.64,
+        "units": "index"
+      },
+      {
+        "cell_id": "r008c003",
+        "latitude": 12.447,
+        "longitude": 6.172917,
+        "start_value": 0.0,
+        "end_value": 0.0,
+        "change": 0.0,
+        "percent_change": 14.15,
+        "units": "index"
+      },
+      {
+        "cell_id": "r008c011",
+        "latitude": 12.447,
+        "longitude": 14.179583,
+        "start_value": 0.0,
+        "end_value": 0.0,
+        "change": 0.0,
+        "percent_change": 12.43,
+        "units": "index"
+      },
+      {
+        "cell_id": "r009c003",
+        "latitude": 13.409,
+        "longitude": 6.172917,
+        "start_value": 0.0,
+        "end_value": 0.0,
+        "change": 0.0,
+        "percent_change": 14.85,
+        "units": "index"
+      },
+      {
+        "cell_id": "r008c004",
+        "latitude": 12.447,
+        "longitude": 7.17375,
+        "start_value": 0.0,
+        "end_value": 0.0,
+        "change": 0.0,
+        "percent_change": 11.13,
+        "units": "index"
+      },
+      {
+        "cell_id": "r001c004",
+        "latitude": 5.713,
+        "longitude": 7.17375,
+        "start_value": 0.0001,
+        "end_value": 0.0001,
+        "change": 0.0,
+        "percent_change": 6.07,
+        "units": "index"
+      },
+      {
+        "cell_id": "r000c005",
+        "latitude": 4.751,
+        "longitude": 8.174583,
+        "start_value": 0.0001,
+        "end_value": 0.0001,
+        "change": 0.0,
+        "percent_change": 6.06,
+        "units": "index"
+      },
+      {
+        "cell_id": "r009c002",
+        "latitude": 13.409,
+        "longitude": 5.172083,
+        "start_value": 0.0,
+        "end_value": 0.0,
+        "change": 0.0,
+        "percent_change": 12.84,
+        "units": "index"
+      },
+      {
+        "cell_id": "r009c004",
+        "latitude": 13.409,
+        "longitude": 7.17375,
+        "start_value": 0.0,
+        "end_value": 0.0,
+        "change": 0.0,
+        "percent_change": 11.27,
+        "units": "index"
+      },
+      {
+        "cell_id": "r007c011",
+        "latitude": 11.485,
+        "longitude": 14.179583,
+        "start_value": 0.0,
+        "end_value": 0.0,
+        "change": 0.0,
+        "percent_change": 8.04,
+        "units": "index"
+      }
+    ],
+    "largest_decreases": [
+      {
+        "cell_id": "r001c001",
+        "latitude": 5.713,
+        "longitude": 4.17125,
+        "start_value": 0.0,
+        "end_value": 0.0,
+        "change": -0.0,
+        "percent_change": -45.02,
+        "units": "index"
+      },
+      {
+        "cell_id": "r005c003",
+        "latitude": 9.561,
+        "longitude": 6.172917,
+        "start_value": 0.0,
+        "end_value": 0.0,
+        "change": -0.0,
+        "percent_change": -7.11,
+        "units": "index"
+      },
+      {
+        "cell_id": "r004c004",
+        "latitude": 8.599,
+        "longitude": 7.17375,
+        "start_value": 0.0001,
+        "end_value": 0.0,
+        "change": -0.0,
+        "percent_change": -5.09,
+        "units": "index"
+      },
+      {
+        "cell_id": "r005c001",
+        "latitude": 9.561,
+        "longitude": 4.17125,
+        "start_value": 0.0,
+        "end_value": 0.0,
+        "change": -0.0,
+        "percent_change": -5.03,
+        "units": "index"
+      },
+      {
+        "cell_id": "r005c002",
+        "latitude": 9.561,
+        "longitude": 5.172083,
+        "start_value": 0.0,
+        "end_value": 0.0,
+        "change": -0.0,
+        "percent_change": -5.12,
+        "units": "index"
+      },
+      {
+        "cell_id": "r004c001",
+        "latitude": 8.599,
+        "longitude": 4.17125,
+        "start_value": 0.0001,
+        "end_value": 0.0001,
+        "change": -0.0,
+        "percent_change": -3.53,
+        "units": "index"
+      },
+      {
+        "cell_id": "r004c003",
+        "latitude": 8.599,
+        "longitude": 6.172917,
+        "start_value": 0.0001,
+        "end_value": 0.0,
+        "change": -0.0,
+        "percent_change": -3.91,
+        "units": "index"
+      },
+      {
+        "cell_id": "r004c002",
+        "latitude": 8.599,
+        "longitude": 5.172083,
+        "start_value": 0.0001,
+        "end_value": 0.0001,
+        "change": -0.0,
+        "percent_change": -3.41,
+        "units": "index"
+      },
+      {
+        "cell_id": "r005c000",
+        "latitude": 9.561,
+        "longitude": 3.170417,
+        "start_value": 0.0001,
+        "end_value": 0.0001,
+        "change": -0.0,
+        "percent_change": -3.27,
+        "units": "index"
+      },
+      {
+        "cell_id": "r005c004",
+        "latitude": 9.561,
+        "longitude": 7.17375,
+        "start_value": 0.0,
+        "end_value": 0.0,
+        "change": -0.0,
+        "percent_change": -3.39,
+        "units": "index"
+      }
+    ],
+    "spatial_path": "change_detection.csv"
+  },
+  "anomaly": {
+    "available": false,
+    "not_requested": true,
+    "reason": "The analysis plan did not request 'anomaly' for this question."
+  },
+  "ranking": {
+    "available": false,
+    "not_requested": true,
+    "reason": "The analysis plan did not request 'zonal_ranking' for this question."
+  },
+  "hotspot": {
+    "available": false,
+    "not_requested": true,
+    "reason": "The analysis plan did not request 'hotspot_ranking' for this question."
+  },
+  "distribution": {
+    "available": true,
+    "units": "index",
+    "histogram": [
+      {
+        "bin_start": 0.0,
+        "bin_end": 0.0,
+        "count": 8
+      },
+      {
+        "bin_start": 0.0,
+        "bin_end": 0.0,
+        "count": 12
+      },
+      {
+        "bin_start": 0.0,
+        "bin_end": 0.0,
+        "count": 13
+      },
+      {
+        "bin_start": 0.0,
+        "bin_end": 0.0,
+        "count": 14
+      },
+      {
+        "bin_start": 0.0,
+        "bin_end": 0.0,
+        "count": 13
+      },
+      {
+        "bin_start": 0.0,
+        "bin_end": 0.0001,
+        "count": 12
+      },
+      {
+        "bin_start": 0.0001,
+        "bin_end": 0.0001,
+        "count": 8
+      },
+      {
+        "bin_start": 0.0001,
+        "bin_end": 0.0001,
+        "count": 15
+      },
+      {
+        "bin_start": 0.0001,
+        "bin_end": 0.0001,
+        "count": 10
+      },
+      {
+        "bin_start": 0.0001,
+        "bin_end": 0.0001,
+        "count": 7
+      },
+      {
+        "bin_start": 0.0001,
+        "bin_end": 0.0001,
+        "count": 5
+      }
+    ],
+    "statistics": {
+      "count": 117.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0001,
+      "range": 0.0001,
+      "p05": 0.0,
+      "p25": 0.0,
+      "p75": 0.0001,
+      "p95": 0.0001,
+      "iqr": 0.0,
+      "skewness": 0.1293,
+      "standard_error": 0.0
+    }
+  },
+  "monthly_climatology": [
+    {
+      "month": 1,
+      "month_name": "January",
+      "mean": 3.817955623686184e-05,
+      "median": 3.834316001585836e-05,
+      "std": 2.0220654326730435e-06,
+      "min": 3.291053996136278e-05,
+      "max": 4.1338221126796334e-05,
+      "count": 20
+    },
+    {
+      "month": 2,
+      "month_name": "February",
+      "mean": 3.498659726585977e-05,
+      "median": 3.469180315855905e-05,
+      "std": 1.4929709976691345e-06,
+      "min": 3.213364243426885e-05,
+      "max": 3.7651407687978614e-05,
+      "count": 20
+    },
+    {
+      "month": 3,
+      "month_name": "March",
+      "mean": 3.701943614846073e-05,
+      "median": 3.749800040556317e-05,
+      "std": 2.4632852203265756e-06,
+      "min": 3.0642899139080684e-05,
+      "max": 3.980384895252061e-05,
+      "count": 20
+    },
+    {
+      "month": 4,
+      "month_name": "April",
+      "mean": 4.1799770624389575e-05,
+      "median": 4.1947547259264974e-05,
+      "std": 2.049493536376861e-06,
+      "min": 3.7052782216997626e-05,
+      "max": 4.5374048707930006e-05,
+      "count": 16
+    },
+    {
+      "month": 5,
+      "month_name": "May",
+      "mean": 4.726029750070605e-05,
+      "median": 4.675555764887821e-05,
+      "std": 1.754717137771043e-06,
+      "min": 4.4487487335129793e-05,
+      "max": 5.0161656809442835e-05,
+      "count": 19
+    },
+    {
+      "month": 6,
+      "month_name": "June",
+      "mean": 5.286288958367208e-05,
+      "median": 5.2781179731649954e-05,
+      "std": 2.037063320328281e-06,
+      "min": 4.943315378718639e-05,
+      "max": 5.779106719044866e-05,
+      "count": 20
+    },
+    {
+      "month": 7,
+      "month_name": "July",
+      "mean": 5.590201923660039e-05,
+      "median": 5.655487352019727e-05,
+      "std": 3.6741473087577826e-06,
+      "min": 4.4985959588803536e-05,
+      "max": 5.9619316457888546e-05,
+      "count": 20
+    },
+    {
+      "month": 8,
+      "month_name": "August",
+      "mean": 6.220117677581833e-05,
+      "median": 6.24512411569707e-05,
+      "std": 2.0279280364324698e-06,
+      "min": 5.683776476603706e-05,
+      "max": 6.504808128748571e-05,
+      "count": 20
+    },
+    {
+      "month": 9,
+      "month_name": "September",
+      "mean": 6.391083147190502e-05,
+      "median": 6.39355779156281e-05,
+      "std": 7.012215475731113e-07,
+      "min": 6.196150918623626e-05,
+      "max": 6.498142606971364e-05,
+      "count": 20
+    },
+    {
+      "month": 10,
+      "month_name": "October",
+      "mean": 6.064189056521229e-05,
+      "median": 6.018291103413995e-05,
+      "std": 2.3704747697895324e-06,
+      "min": 5.632078526858525e-05,
+      "max": 6.51830638442261e-05,
+      "count": 16
+    },
+    {
+      "month": 11,
+      "month_name": "November",
+      "mean": 5.222106100831171e-05,
+      "median": 5.182417748554237e-05,
+      "std": 2.7211520417385393e-06,
+      "min": 4.838327133636237e-05,
+      "max": 5.7008482108375825e-05,
+      "count": 19
+    },
+    {
+      "month": 12,
+      "month_name": "December",
+      "mean": 4.367883571630157e-05,
+      "median": 4.3748225762500574e-05,
+      "std": 2.145449540033538e-06,
+      "min": 4.0002347546138394e-05,
+      "max": 4.834009188870024e-05,
+      "count": 20
+    }
+  ],
+  "annual_aggregation": [
+    {
+      "year": 2021,
+      "mean": 4.8882972735508194e-05,
+      "median": 4.864462378369599e-05,
+      "std": 1.0138761443125182e-05,
+      "min": 3.344597855784627e-05,
+      "max": 6.405513535363083e-05,
+      "count": 46,
+      "months_observed": 12
+    },
+    {
+      "year": 2022,
+      "mean": 4.817158189954226e-05,
+      "median": 4.887679552169889e-05,
+      "std": 1.0377458728218172e-05,
+      "min": 3.0642899139080684e-05,
+      "max": 6.444501570061238e-05,
+      "count": 46,
+      "months_observed": 12
+    },
+    {
+      "year": 2023,
+      "mean": 5.015045493002412e-05,
+      "median": 4.966459841829533e-05,
+      "std": 9.924561435498e-06,
+      "min": 3.4146773298602935e-05,
+      "max": 6.476659291342828e-05,
+      "count": 46,
+      "months_observed": 12
+    },
+    {
+      "year": 2024,
+      "mean": 4.9132798998045084e-05,
+      "median": 4.826819823868795e-05,
+      "std": 1.0471639455121595e-05,
+      "min": 3.291053996136278e-05,
+      "max": 6.51830638442261e-05,
+      "count": 46,
+      "months_observed": 12
+    },
+    {
+      "year": 2025,
+      "mean": 4.940217490241428e-05,
+      "median": 4.8718172703826206e-05,
+      "std": 9.756590931036722e-06,
+      "min": 3.592702013204808e-05,
+      "max": 6.458028345247484e-05,
+      "count": 46,
+      "months_observed": 12
+    }
+  ],
+  "monthly_precipitation_totals": [],
+  "class_composition": {
+    "available": false,
+    "reason": "viirs_ndvi is a continuous variable, so class composition does not apply."
+  },
+  "class_change": {
+    "available": false,
+    "reason": "viirs_ndvi is a continuous variable, so class change does not apply."
+  },
+  "regional_comparison": null
+}

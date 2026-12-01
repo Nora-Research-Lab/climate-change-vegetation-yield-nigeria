@@ -1,0 +1,2718 @@
+{
+  "title": "How climate change has affected vegetation yield over the past 5 yea…",
+  "conversationId": "conv-1796107062130-0pv5w",
+  "createdAt": "2026-12-01T06:37:42.131Z",
+  "updatedAt": "2026-12-01T06:46:33.742Z",
+  "exportedAt": "2026-12-01T06:48:25.008Z",
+  "turns": [
+    {
+      "id": "turn-1796107062117-8pij",
+      "kind": "chat",
+      "query": "How climate change has affected vegetation yield over the past 5 years in Nigeria?",
+      "createdAt": "2026-12-01T06:37:42.124Z",
+      "submissionOptions": {
+        "outputs": [
+          "maps",
+          "charts",
+          "csv",
+          "statistics"
+        ],
+        "studyAreaMode": "location",
+        "location": {
+          "name": "The",
+          "country": null,
+          "admin_level": null,
+          "region_id": null
+        },
+        "hasManualOverrides": false
+      },
+      "error": {
+        "message": "400 {\"error\":{\"message\":\"Tool call validation failed: tool call validation failed: parameters for tool run_earth_observation_analysis did not match schema: errors: [`/dataset_key`: expected null or string, but got array]\",\"type\":\"invalid_request_error\",\"code\":\"tool_use_failed\",\"failed_generation\":\"{\\\"name\\\": \\\"run_earth_observation_analysis\\\", \\\"arguments\\\": {\\n  \\\"assistant_handoff\\\": \\\"Assess how climate change has affected vegetation yield in Nigeria over the past 5 years (2021-2025) by analyzing NDVI/EVI trends and their correlation with temperature and precipitation.\\\",\\n  \\\"question\\\": \\\"How have vegetation indices (NDVI/EVI) changed in Nigeria from 2021 to 2025, and how are these changes related to trends in temperature and precipitation?\\\",\\n  \\\"dataset_key\\\": [\\\"modis_ndvi\\\", \\\"modis_evi\\\", \\\"era5_air_temp_monthly\\\", \\\"imerg_precip_monthly\\\"],\\n  \\\"location_name\\\": \\\"Nigeria\\\",\\n  \\\"study_area_mode\\\": \\\"location\\\",\\n  \\\"start_date\\\": \\\"2021-01-01\\\",\\n  \\\"end_date\\\": \\\"2025-12-31\\\",\\n  \\\"outputs\\\": null,\\n  \\\"band\\\": null,\\n  \\\"country\\\": \\\"Nigeria\\\",\\n  \\\"north\\\": null,\\n  \\\"south\\\": null,\\n  \\\"east\\\": null,\\n  \\\"west\\\": null,\\n  \\\"latitude\\\": null,\\n  \\\"longitude\\\": null,\\n  \\\"radius_km\\\": null,\\n  \\\"comparison_locations\\\": null,\\n  \\\"quality_level\\\": null,\\n  \\\"band\\\": null\\n}}\"}}",
+        "endpoint": "/api/chat",
+        "isNetworkError": false,
+        "timestamp": "2026-12-01T06:37:45.268Z"
+      }
+    },
+    {
+      "id": "turn-1796107107025-xu8v",
+      "kind": "chat",
+      "query": "What data is needed to run the analysis?",
+      "createdAt": "2026-12-01T06:38:27.025Z",
+      "submissionOptions": {
+        "outputs": [
+          "maps",
+          "charts",
+          "csv",
+          "statistics"
+        ],
+        "studyAreaMode": "location",
+        "hasManualOverrides": false
+      },
+      "assistantReply": "### What you’ll need to quantify the climate‑change signal on vegetation productivity (often expressed as “yield” in a remote‑sensing sense) for Nigeria over the last 5 years (2021‑2025)\n\n| **Data type** | **Why it’s needed** | **Suggested Lumens datasets** | **Temporal resolution** | **Spatial resolution** |\n|---------------|--------------------|------------------------------|-------------------------|------------------------|\n| **Vegetation greenness / productivity** | Primary indicator of plant health and “yield”. NDVI and EVI capture the fraction of photosynthetically active vegetation and are widely used for trend and anomaly analyses. | • **modis_ndvi** – MODIS Terra 16‑day NDVI (250 m)  <br>• **viirs_ndvi** – VIIRS 16‑day NDVI (500 m)  <br>• **modis_evi** – MODIS Terra 16‑day EVI (250 m)  <br>• **viirs_evi** – VIIRS 16‑day EVI (500 m) | 16‑day composites (can be aggregated to monthly/annual) | 250 m (MODIS) or 500 m (VIIRS) |\n| **Air temperature** | Direct climate variable that drives phenology, evapotranspiration, and stress. Monthly means allow trend detection and correlation with vegetation. | • **era5_air_temp_monthly** – 2 m air temperature (monthly)  <br>• **era5_skin_temp_monthly** – Land‑surface skin temperature (monthly) | Monthly | ~9 km (ERA5‑Land) |\n| **Precipitation** | Water supply is the other main driver of vegetation productivity. Both total amount and seasonality matter. | • **imerg_precip_monthly** – GPM IMERG monthly precipitation (0.1° ≈ 10 km)  <br>• **chirps_precip_daily** – CHIRPS daily precipitation (0.05° ≈ 5 km) – can be summed to monthly/annual | Daily → monthly aggregates | 5–10 km |\n| **Soil moisture (optional but very helpful)** | Soil water availability integrates precipitation and evapotranspiration; useful for separating temperature‑driven stress from water‑stress. | • **fldas_soil_moisture_monthly** – FLDAS Noah L4 soil moisture (monthly) | Monthly | 0.1° (≈ 10 km) |\n| **Land‑cover / land‑use mask** | Needed to isolate agricultural / natural vegetation areas and to avoid mixing with built‑up or water bodies. | • **modis_landcover** – MODIS IGBP land‑cover (500 m) | Yearly (available each year) | 500 m |\n| **Administrative boundaries for Nigeria** | To clip all products to the country and, if desired, to its 36 states or specific agro‑ecological zones. | Not in the Lumens catalog, but can be obtained from a public GIS source (e.g., GADM, Natural Earth). | — | — |\n| **Study‑area geometry** | Either a simple country polygon or a set of agro‑ecological zones (e.g., Sudan Savanna, Sahel, Guinea‑Coast). | Provide coordinates or upload a shapefile; otherwise use the “resolve_place_coordinates” tool to fetch Nigeria’s boundary. | — | — |\n\n---\n\n## 1. Temporal window\n- **Start:** 1 January 2021 (or the first full month of 2021)  \n- **End:** 31 December 2025 (or the latest available month in 2025).  \n- All datasets above have coverage that comfortably spans this interval.\n\n## 2. Spatial extent\n- Whole **Nigeria** (≈ 923 000 km²).  \n- Optionally break down by **state**, **agro‑ecological zone**, or by a user‑defined buffer around key agricultural belts.\n\n## 3. Typical workflow (high‑level)\n\n1. **Acquire & pre‑process** each dataset**  \n   - Re‑project to a common CRS (e.g., WGS 84).  \n   - Resample to a common grid (e.g., 0.05° ≈ 5 km) or keep native resolution and aggregate later.  \n   - Mask out non‑vegetated pixels using the land‑cover product (keep classes 1‑5 for cropland, grassland, forest, etc.).\n\n2. **Derive vegetation metrics**  \n   - Compute **annual mean NDVI/EVI** for each pixel (average the 16‑day composites).  \n   - Optionally calculate **peak NDVI**, **start‑of‑season (SOS)**, **end‑of‑season (EOS)** using a simple threshold or the “maximum curvature” method.\n\n3. **Derive climate metrics**  \n   - Compute **monthly and annual mean air temperature** and **total precipitation**.  \n   - If using CHIRPS daily, aggregate to monthly totals to match the precipitation product.  \n   - Derive **temperature anomalies** (difference from the 30‑year climatology, e.g., 1991‑2020) – the ERA5 dataset already includes long‑term means that can be subtracted.  \n   - Compute **precipitation anomalies** similarly.\n\n4. **Trend analysis (2021‑2025)**  \n   - For each pixel (or for each administrative unit), fit a **linear regression** of NDVI/EVI against time to obtain a vegetation trend (% / yr).  \n   - Do the same for temperature and precipitation to obtain climate trends.\n\n5. **Correlation / attribution**  \n   - **Pixel‑wise Pearson or Spearman correlation** between NDVI/EVI anomalies and temperature/precipitation anomalies.  \n   - **Multiple linear regression**: NDVI = β₀ + β₁·Temp + β₂·Prec + ε, to separate the relative influence of each driver.  \n   - **Partial correlation** can be added to control for the other variable.\n\n6. **Statistical significance**  \n   - Apply a **Mann‑Kendall trend test** (non‑parametric) to verify that observed trends are unlikely to be due to random variation.  \n   - Use a **Bonferroni or FDR correction** when testing many pixels.\n\n7. **Visualization & reporting**  \n   - **Maps** of NDVI/EVI trends, temperature trends, precipitation trends, and the correlation coefficients.  \n   - **Time‑series plots** for selected states or key agricultural zones.  \n   - **Bar charts** summarising average trend per state and the proportion of area where temperature is the dominant driver vs. precipitation.\n\n## 4. Key considerations for a robust “climate‑change impact” assessment\n\n| Issue | Why it matters | Suggested mitigation |\n|-------|----------------|----------------------|\n| **Short time series (5 yr)** | Five years is relatively brief for climate‑trend detection; results can be noisy. | Complement with a **baseline climatology** (e.g., 1991‑2020) to compute anomalies, and clearly state the uncertainty. |\n| **Inter‑annual climate variability** (e.g., El Niño/La Niña) | Can dominate the signal over a 5‑yr window. | Include a **seasonal decomposition** (trend + seasonal + residual) or filter out known ENSO years. |\n| **Land‑use change** | Expanding agriculture or urbanization can affect NDVI independent of climate. | Use the **land‑cover change** product (modis_landcover) to mask or account for areas where land‑cover class changes during the period. |\n| **Data gaps / cloud contamination** | MODIS/VIIRS composites are generally cloud‑free, but occasional gaps remain. | Use the **16‑day composites** (already cloud‑masked) and, if necessary, fill small gaps with temporal interpolation. |\n| **Spatial resolution mismatch** | Climate reanalysis (≈ 10 km) is coarser than NDVI (250 m). | **Aggregate NDVI/EVI** to the coarser climate grid for correlation, or downscale climate variables using terrain or statistical methods if finer detail is required. |\n\n## 5. Putting it together – a concise “research question” you could feed to the on‑demand analysis tool\n\n> *“Quantify the trend in annual mean NDVI over Nigeria from 2021‑2025,"
+    },
+    {
+      "id": "turn-1796107186115-irxx",
+      "kind": "chat",
+      "query": "Put together the best datasets combination so we have a very solid research work and also data backed.",
+      "createdAt": "2026-12-01T06:39:46.117Z",
+      "submissionOptions": {
+        "outputs": [
+          "maps",
+          "charts",
+          "csv",
+          "statistics"
+        ],
+        "studyAreaMode": "location",
+        "hasManualOverrides": false
+      },
+      "assistantReply": "To tailor the dataset package to your exact needs, could you let me know a few details?\n\n1️⃣ Do you want the analysis at the national level only, or also broken down by states or agro‑ecological zones?\n2️⃣ Which vegetation index(s) are most important for you – NDVI, EVI, or both?\n3️⃣ Are you interested in any additional climate variables beyond temperature and precipitation (e.g., soil moisture, solar radiation)?\n4️⃣ What output formats do you prefer for the final products (e.g., GIS rasters, CSV tables, interactive web maps)?\n\nYour answers will help me assemble the optimal combination of datasets and processing steps."
+    },
+    {
+      "id": "turn-1796107198254-g4jx",
+      "kind": "chat",
+      "query": "Both national and state, NDVI & EVI, include soil moisture & solar radiation, interactive web map.",
+      "createdAt": "2026-12-01T06:39:58.254Z",
+      "submissionOptions": {
+        "studyAreaMode": "location"
+      },
+      "assistantReply": "I’m ready to assemble a solid dataset suite for a national‑ and state‑level NDVI/EVI trend analysis with temperature, precipitation, soil moisture and solar‑radiation information, plus an interactive web map. I need a couple of details to finalize the package:"
+    },
+    {
+      "id": "turn-1796107230768-wvne",
+      "kind": "chat",
+      "query": "Proceed with ERA5 surface solar radiation (if available) as a proxy for solar radiation.",
+      "createdAt": "2026-12-01T06:40:30.768Z",
+      "submissionOptions": {
+        "studyAreaMode": "location"
+      },
+      "assistantReply": "The Lumens catalog does not include a surface solar‑radiation dataset (e.g., ERA5‑Land solar radiation). Would you like to (1) continue without a solar‑radiation variable, (2) use a proxy such as temperature‑derived radiation, or (3) add a different climate variable that is available?"
+    },
+    {
+      "id": "turn-1796107245870-swd8",
+      "kind": "analysis",
+      "query": "Continue without solar radiation",
+      "createdAt": "2026-12-01T06:40:45.870Z",
+      "submissionOptions": {
+        "studyAreaMode": "location",
+        "startDate": "2021-01-01",
+        "endDate": "2025-12-31",
+        "outputs": [
+          "charts",
+          "statistics",
+          "maps"
+        ],
+        "datasetKey": "viirs_ndvi",
+        "band": "NDVI",
+        "qualityLevel": "moderate",
+        "studyAreaDisplayLabel": "Nigeria",
+        "location": {
+          "name": "Nigeria",
+          "country": "Nigeria",
+          "admin_level": null,
+          "region_id": null
+        }
+      },
+      "assistantReply": "Quantify annual mean NDVI and EVI trends for Nigeria (2021‑2025) at national and state scales, and assess relationships with temperature, precipitation, and soil moisture.",
+      "analysisId": "e9c676bc54d043bfb6774001eccd5e64",
+      "provenance": "earth_engine",
+      "result": {
+        "analysisId": "e9c676bc54d043bfb6774001eccd5e64",
+        "status": "completed",
+        "title": "What are the spatial trends in NDVI and EVI across Nigeria and its state",
+        "query": "What are the spatial trends in NDVI and EVI across Nigeria and its states from 2021‑2025, and how are they correlated with temperature, precipitation and soil moisture?",
+        "summary": "I analysed VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI (band NDVI, index) for Nigeria over 2021-01-01 to 2025-12-31, using the 16-day composite record at 500 m native resolution with moderate quality filtering. 230 valid observation timestamps were retrieved and 117 of 120 analysis grid cells contained valid data.\n\nThe area-mean value over the study area is 0.00 index (median 0.00 index), ranging from 0.00 index to 0.00 index across observations, with a standard deviation of 0.00 index. The 95% confidence interval of the mean is 0.00 index to 0.00 index.\n\nTrend: the record is sub-annual, so the annual cycle was removed with a harmonic fit (annual amplitude 0.00 index). The Mann-Kendall test on the seasonally adjusted residuals gives S = 2,305.0, tau = 0.088 and p = 0.3509, so the trend is not statistically significant at the 95% level (p >= 0.05). Sen's slope is 0.0000 index/year, and the least-squares slope is 0.0000 index/year (R2 = 0.025). For reference, testing the raw seasonal series instead gives p = 0.7093, which is why the seasonal correction matters. A Pettitt change-point test found no significant change point at the 95% level (strongest candidate 2023-05-17).\n\nChange between 2021-01-01 and 2025-01-01: 76 of 117 grid cells increased and 41 decreased, with a mean change of 0.000 index and a range from 0.000 index to 0.000 index. The largest increase is 0.000 index at 4.7510 N, 7.1738 E (cell r000c004). The largest decrease is 0.000 index at 5.7130 N, 4.1712 E.\n\nLand-cover change could not be quantified: viirs_ndvi is a continuous variable, so class change does not apply.",
+        "keyFindings": [
+          "Area-mean value over the study area (Nigeria): 0 index",
+          "Trend in the area-mean series (Sen's slope) (Nigeria): 0 index/year",
+          "Largest per-cell increase between the first and last year (4.751, 7.17375): 0 index"
+        ],
+        "keyFindingItems": [
+          {
+            "finding": "Area-mean value over the study area",
+            "value": 0,
+            "units": "index",
+            "location": "Nigeria",
+            "evidence": "statistics.temporal.mean (area mean of the quality-masked time series)"
+          },
+          {
+            "finding": "Trend in the area-mean series (Sen's slope)",
+            "value": 0,
+            "units": "index/year",
+            "location": "Nigeria",
+            "evidence": "trend.mann_kendall.p_value=0.35089821778291946; significant_at_95=False; trend.sens_slope.slope_per_year"
+          },
+          {
+            "finding": "Largest per-cell increase between the first and last year",
+            "value": 0,
+            "units": "index",
+            "location": "4.751, 7.17375",
+            "evidence": "change.largest_increases[0]"
+          }
+        ],
+        "measurements": [
+          {
+            "label": "Area-mean value over the study area",
+            "value": 0,
+            "unit": "index",
+            "context": "Nigeria"
+          },
+          {
+            "label": "Trend in the area-mean series (Sen's slope)",
+            "value": 0,
+            "unit": "index/year",
+            "context": "Nigeria"
+          },
+          {
+            "label": "Largest per-cell increase between the first and last year",
+            "value": 0,
+            "unit": "index",
+            "context": "4.751, 7.17375"
+          },
+          {
+            "label": "Temporal Area Mean",
+            "value": 0,
+            "unit": "index",
+            "uncertainty": "95% CI: 0–0.0001",
+            "context": "230 timestamps"
+          },
+          {
+            "label": "Temporal Min / Max",
+            "value": "0 – 0.0001",
+            "unit": "index",
+            "context": "2021-01-01 to 2025-12-27"
+          },
+          {
+            "label": "Spatial Grid Mean",
+            "value": 0,
+            "unit": "index",
+            "context": "117 grid cells"
+          }
+        ],
+        "geographicalObservations": [
+          {
+            "region": "Nigeria",
+            "observation": "Study area covering 1410563.975 km² (declared offline gazetteer bounding box (not an administrative boundary)).",
+            "magnitude": "117 grid cells"
+          }
+        ],
+        "uncertaintyAndLimitations": [
+          "NDVI is a greenness index, not vegetation cover, biomass or health in a clinical sense.",
+          "Saturates over dense canopy; EVI is preferable there.",
+          "16-day best-pixel composite mixes observation dates within each period.",
+          "Successor to MODIS MOD13Q1; do not combine the two series without documenting the sensor change.",
+          "Reduction scale coarsened from 500 m to 1,188 m to keep the 1,410,564 km2 study area inside the 1,000,000-pixel reduction budget.",
+          "The Mann-Kendall test did not detect a statistically significant monotonic trend at the 95% level for the area-mean series.",
+          "Grid-cell values are area means; they smooth sub-cell variability and cannot resolve features finer than the native resolution."
+        ],
+        "followUpSuggestions": [],
+        "maps": [
+          {
+            "id": "spatial-grid-map",
+            "title": "vegetation index ndvi — Nigeria",
+            "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+            "dataset": "NASA/VIIRS/002/VNP13A1",
+            "datasetDisplayName": "VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI",
+            "variable": "NDVI",
+            "units": "index",
+            "observationPeriod": "2021-01-01 – 2025-12-31",
+            "spatialResolution": "500 m",
+            "center": [
+              8.675,
+              9.08
+            ],
+            "zoom": 9,
+            "bounds": [
+              [
+                2.67,
+                4.27
+              ],
+              [
+                14.68,
+                13.89
+              ]
+            ],
+            "legend": {
+              "title": "NDVI",
+              "min": 0,
+              "max": 0.0001,
+              "unit": "index",
+              "stops": [
+                {
+                  "color": "#2563eb"
+                },
+                {
+                  "color": "#16a34a"
+                },
+                {
+                  "color": "#eab308"
+                },
+                {
+                  "color": "#dc2626"
+                }
+              ]
+            },
+            "layers": [
+              {
+                "id": "analysis-grid",
+                "name": "Analysis Grid Cells",
+                "type": "choropleth",
+                "visible": true,
+                "opacity": 0.72,
+                "url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/analysis_grid.geojson",
+                "property": "mean",
+                "colorScale": [
+                  "#2563eb",
+                  "#16a34a",
+                  "#eab308",
+                  "#dc2626"
+                ]
+              },
+              {
+                "id": "study-area-boundary",
+                "name": "Study Area Boundary",
+                "type": "boundary",
+                "visible": true,
+                "opacity": 0.9,
+                "url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/study_area.geojson"
+              }
+            ]
+          }
+        ],
+        "charts": [
+          {
+            "id": "annual-aggregation",
+            "title": "Annual Aggregation",
+            "subtitle": "Yearly area-mean, minimum, and maximum across observed timestamps",
+            "type": "line",
+            "xKey": "year",
+            "xLabel": "Year",
+            "yLabel": "index",
+            "unit": "index",
+            "sourceDataset": "NASA/VIIRS/002/VNP13A1",
+            "observationPeriod": "2021-01-01 – 2025-12-31",
+            "series": [
+              {
+                "key": "mean",
+                "name": "Annual Mean",
+                "color": "#2563eb",
+                "unit": "index"
+              },
+              {
+                "key": "max",
+                "name": "Maximum",
+                "color": "#dc2626",
+                "unit": "index"
+              },
+              {
+                "key": "min",
+                "name": "Minimum",
+                "color": "#0f766e",
+                "unit": "index"
+              }
+            ],
+            "data": [
+              {
+                "year": 2021,
+                "mean": 0.000048882972735508194,
+                "max": 0.00006405513535363083,
+                "min": 0.00003344597855784627
+              },
+              {
+                "year": 2022,
+                "mean": 0.00004817158189954226,
+                "max": 0.00006444501570061238,
+                "min": 0.000030642899139080684
+              },
+              {
+                "year": 2023,
+                "mean": 0.00005015045493002412,
+                "max": 0.00006476659291342828,
+                "min": 0.000034146773298602935
+              },
+              {
+                "year": 2024,
+                "mean": 0.000049132798998045084,
+                "max": 0.0000651830638442261,
+                "min": 0.00003291053996136278
+              },
+              {
+                "year": 2025,
+                "mean": 0.00004940217490241428,
+                "max": 0.00006458028345247484,
+                "min": 0.00003592702013204808
+              }
+            ]
+          },
+          {
+            "id": "monthly-climatology",
+            "title": "Monthly Climatology",
+            "subtitle": "Seasonal cycle averaged across the observation period",
+            "type": "composed",
+            "xKey": "month_name",
+            "xLabel": "Month",
+            "yLabel": "index",
+            "unit": "index",
+            "sourceDataset": "NASA/VIIRS/002/VNP13A1",
+            "observationPeriod": "2021-01-01 – 2025-12-31",
+            "series": [
+              {
+                "key": "mean",
+                "name": "Monthly Mean",
+                "type": "line",
+                "color": "#2563eb",
+                "unit": "index"
+              },
+              {
+                "key": "median",
+                "name": "Median",
+                "type": "line",
+                "color": "#0f766e",
+                "unit": "index"
+              }
+            ],
+            "data": [
+              {
+                "month_name": "Jan",
+                "mean": 0.00003817955623686184,
+                "median": 0.00003834316001585836
+              },
+              {
+                "month_name": "Feb",
+                "mean": 0.00003498659726585977,
+                "median": 0.00003469180315855905
+              },
+              {
+                "month_name": "Mar",
+                "mean": 0.00003701943614846073,
+                "median": 0.00003749800040556317
+              },
+              {
+                "month_name": "Apr",
+                "mean": 0.000041799770624389575,
+                "median": 0.000041947547259264974
+              },
+              {
+                "month_name": "May",
+                "mean": 0.00004726029750070605,
+                "median": 0.00004675555764887821
+              },
+              {
+                "month_name": "Jun",
+                "mean": 0.00005286288958367208,
+                "median": 0.000052781179731649954
+              },
+              {
+                "month_name": "Jul",
+                "mean": 0.00005590201923660039,
+                "median": 0.00005655487352019727
+              },
+              {
+                "month_name": "Aug",
+                "mean": 0.00006220117677581833,
+                "median": 0.0000624512411569707
+              },
+              {
+                "month_name": "Sep",
+                "mean": 0.00006391083147190502,
+                "median": 0.0000639355779156281
+              },
+              {
+                "month_name": "Oct",
+                "mean": 0.00006064189056521229,
+                "median": 0.00006018291103413995
+              },
+              {
+                "month_name": "Nov",
+                "mean": 0.00005222106100831171,
+                "median": 0.00005182417748554237
+              },
+              {
+                "month_name": "Dec",
+                "mean": 0.00004367883571630157,
+                "median": 0.000043748225762500574
+              }
+            ]
+          },
+          {
+            "id": "spatial-distribution",
+            "title": "Spatial Value Distribution",
+            "subtitle": "Frequency distribution across analysis grid cells",
+            "type": "distribution",
+            "xKey": "bin",
+            "xLabel": "index",
+            "yLabel": "Grid cells",
+            "unit": "cells",
+            "sourceDataset": "NASA/VIIRS/002/VNP13A1",
+            "observationPeriod": "2021-01-01 – 2025-12-31",
+            "series": [
+              {
+                "key": "count",
+                "name": "Grid Cell Count",
+                "color": "#2563eb",
+                "unit": "cells"
+              }
+            ],
+            "data": [
+              {
+                "bin": "0–0",
+                "count": 8
+              },
+              {
+                "bin": "0–0",
+                "count": 12
+              },
+              {
+                "bin": "0–0",
+                "count": 13
+              },
+              {
+                "bin": "0–0",
+                "count": 14
+              },
+              {
+                "bin": "0–0",
+                "count": 13
+              },
+              {
+                "bin": "0–0.0001",
+                "count": 12
+              },
+              {
+                "bin": "0.0001–0.0001",
+                "count": 8
+              },
+              {
+                "bin": "0.0001–0.0001",
+                "count": 15
+              },
+              {
+                "bin": "0.0001–0.0001",
+                "count": 10
+              },
+              {
+                "bin": "0.0001–0.0001",
+                "count": 7
+              },
+              {
+                "bin": "0.0001–0.0001",
+                "count": 5
+              }
+            ]
+          }
+        ],
+        "staticMaps": [
+          {
+            "filename": "map_study_area.png",
+            "type": "map",
+            "description": "Locator map of the study area boundary and analysis grid for Nigeria.",
+            "size_bytes": 60768,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/map_study_area.png",
+            "metadata": {
+              "region": "Nigeria",
+              "grid_cells": 120
+            }
+          },
+          {
+            "filename": "map_mean.png",
+            "type": "map",
+            "description": "Map of NDVI (overall) for Nigeria, built from the analysis grid.",
+            "size_bytes": 52206,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/map_mean.png",
+            "metadata": {
+              "snapshot": "overall",
+              "units": "index",
+              "min": 0,
+              "max": 0.0001
+            }
+          },
+          {
+            "filename": "map_last_year.png",
+            "type": "map",
+            "description": "Map of NDVI (period_end) for Nigeria, built from the analysis grid.",
+            "size_bytes": 51731,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/map_last_year.png",
+            "metadata": {
+              "snapshot": "period_end",
+              "units": "index",
+              "min": 0,
+              "max": 0.0001
+            }
+          },
+          {
+            "filename": "map_change.png",
+            "type": "map",
+            "description": "Change-detection map: NDVI difference between the last and first calendar year of the record for Nigeria.",
+            "size_bytes": 54363,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/map_change.png",
+            "metadata": {
+              "snapshot": "overall",
+              "units": "index",
+              "min": 0,
+              "max": 0,
+              "change_method": "Per grid cell, the mean of all valid observations in the first calendar year is subtracted from the mean in the last calendar year. No interpolation or gap filling is applied.",
+              "start_period": {
+                "start": "2021-01-01",
+                "end": "2021-12-31"
+              },
+              "end_period": {
+                "start": "2025-01-01",
+                "end": "2025-12-31"
+              }
+            }
+          }
+        ],
+        "staticCharts": [
+          {
+            "filename": "chart_timeseries.png",
+            "type": "chart",
+            "description": "Time series of NDVI for Nigeria with the least-squares trend.",
+            "size_bytes": 115972,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/chart_timeseries.png",
+            "metadata": {
+              "timestamps": 230,
+              "units": "index"
+            }
+          },
+          {
+            "filename": "chart_monthly_climatology.png",
+            "type": "chart",
+            "description": "Monthly climatology computed from the retrieved observations, with inter-annual variability.",
+            "size_bytes": 42655,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/chart_monthly_climatology.png",
+            "metadata": {}
+          },
+          {
+            "filename": "chart_annual_trend.png",
+            "type": "chart",
+            "description": "Annual aggregation of the retrieved observations with inter-annual variability.",
+            "size_bytes": 48192,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/chart_annual_trend.png",
+            "metadata": {}
+          },
+          {
+            "filename": "chart_distribution.png",
+            "type": "chart",
+            "description": "Distribution of grid-cell mean values across the study area.",
+            "size_bytes": 47704,
+            "data_class": "derived",
+            "media_type": "image/png",
+            "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/chart_distribution.png",
+            "metadata": {}
+          }
+        ],
+        "downloads": {
+          "csv": [
+            {
+              "filename": "original_pixel_sample.csv",
+              "type": "csv",
+              "description": "Original pixel sample (no valid pixels were sampled).",
+              "size_bytes": 27,
+              "data_class": "original",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/original_pixel_sample.csv",
+              "metadata": {
+                "rows": 1,
+                "columns": [
+                  "note"
+                ]
+              }
+            },
+            {
+              "filename": "derived_pixel_sample.csv",
+              "type": "csv",
+              "description": "Derived pixel sample (no valid pixels).",
+              "size_bytes": 27,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/derived_pixel_sample.csv",
+              "metadata": {
+                "rows": 1,
+                "columns": [
+                  "note"
+                ]
+              }
+            },
+            {
+              "filename": "timeseries.csv",
+              "type": "csv",
+              "description": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+              "size_bytes": 41119,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/timeseries.csv",
+              "metadata": {
+                "rows": 230,
+                "complete": true
+              }
+            },
+            {
+              "filename": "grid_statistics.csv",
+              "type": "csv",
+              "description": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+              "size_bytes": 78017,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/grid_statistics.csv",
+              "metadata": {
+                "cell_value": "area mean",
+                "snapshots": [
+                  "overall",
+                  "period_end",
+                  "period_start"
+                ]
+              }
+            },
+            {
+              "filename": "change_detection.csv",
+              "type": "csv",
+              "description": "Per-cell change between the first and last calendar year of the record (2021-01-01 vs 2025-12-31).",
+              "size_bytes": 1277,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/change_detection.csv",
+              "metadata": {
+                "units": "index",
+                "cells_compared": 117
+              }
+            }
+          ],
+          "geotiff": [
+            {
+              "filename": "raster_composite.tif",
+              "type": "geotiff",
+              "description": "Georeferenced GeoTIFF of NDVI (VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI) for Nigeria: per-pixel mean over 2021-01-01 to 2025-12-31 at the native 500 m resolution. This is a derived composite, not a single original acquisition.",
+              "size_bytes": 18262673,
+              "data_class": "derived",
+              "media_type": "image/tiff",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/raster_composite.tif",
+              "metadata": {
+                "dataset_id": "NASA/VIIRS/002/VNP13A1",
+                "band": "NDVI",
+                "units": "index",
+                "scale_factor": 0.0001,
+                "offset": 0,
+                "native_resolution_m": 500,
+                "crs": "EPSG:4326",
+                "temporal_statistic": "mean",
+                "period": "2021-01-01..2025-12-31",
+                "complete": true,
+                "georeferenced": true,
+                "derivation": "Per-pixel mean of the quality-masked NDVI observations between 2021-01-01 and 2025-12-31. Pixel values are already converted to index using scale=0.0001 and offset=0.0; the source DNs are not stored in this raster.",
+                "resolution_preserved": true,
+                "clipped_to_study_area": true,
+                "width": 2675,
+                "height": 2143,
+                "transform": [
+                  0.004491576420597608,
+                  0,
+                  2.667996393834979,
+                  0,
+                  -0.004491576420597608,
+                  13.8924458689084
+                ],
+                "bounds": [
+                  2.667996393834979,
+                  4.266997599567727,
+                  14.682963318933579,
+                  13.8924458689084
+                ],
+                "pixel_size_native": [
+                  0.004491576420597608,
+                  0.004491576420597608
+                ],
+                "dtype": "float32",
+                "nodata": null,
+                "nodata_is_nan": true
+              }
+            }
+          ],
+          "geojson": [
+            {
+              "filename": "analysis_grid.geojson",
+              "type": "geojson",
+              "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+              "size_bytes": 98036,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/analysis_grid.geojson",
+              "metadata": {}
+            },
+            {
+              "filename": "study_area.geojson",
+              "type": "geojson",
+              "description": "Study-area boundary used for Nigeria (declared offline gazetteer bounding box (not an administrative boundary)).",
+              "size_bytes": 897,
+              "data_class": "original",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/study_area.geojson",
+              "metadata": {}
+            }
+          ],
+          "json": [
+            {
+              "filename": "analysis_statistics.json",
+              "type": "json",
+              "description": "All deterministic analytical results for this analysis, as computed by the engine.",
+              "size_bytes": 20242,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/analysis_statistics.json",
+              "metadata": {}
+            }
+          ]
+        },
+        "artifactManifestUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/manifest.json",
+        "artifactManifest": {
+          "counts": {
+            "total": 20,
+            "original": 2,
+            "derived": 18
+          },
+          "files": [
+            {
+              "filename": "analysis_grid.geojson",
+              "type": "geojson",
+              "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+              "size_bytes": 98036,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/analysis_grid.geojson",
+              "metadata": {}
+            },
+            {
+              "filename": "analysis_result.json",
+              "type": "json",
+              "description": "Complete machine-readable analysis result including all statistics and artifact references.",
+              "size_bytes": 51395,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/analysis_result.json",
+              "metadata": {}
+            },
+            {
+              "filename": "analysis_statistics.json",
+              "type": "json",
+              "description": "All deterministic analytical results for this analysis, as computed by the engine.",
+              "size_bytes": 20242,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/analysis_statistics.json",
+              "metadata": {}
+            },
+            {
+              "filename": "change_detection.csv",
+              "type": "csv",
+              "description": "Per-cell change between the first and last calendar year of the record (2021-01-01 vs 2025-12-31).",
+              "size_bytes": 1277,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/change_detection.csv",
+              "metadata": {
+                "units": "index",
+                "cells_compared": 117
+              }
+            },
+            {
+              "filename": "chart_annual_trend.png",
+              "type": "chart",
+              "description": "Annual aggregation of the retrieved observations with inter-annual variability.",
+              "size_bytes": 48192,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/chart_annual_trend.png",
+              "metadata": {}
+            },
+            {
+              "filename": "chart_distribution.png",
+              "type": "chart",
+              "description": "Distribution of grid-cell mean values across the study area.",
+              "size_bytes": 47704,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/chart_distribution.png",
+              "metadata": {}
+            },
+            {
+              "filename": "chart_monthly_climatology.png",
+              "type": "chart",
+              "description": "Monthly climatology computed from the retrieved observations, with inter-annual variability.",
+              "size_bytes": 42655,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/chart_monthly_climatology.png",
+              "metadata": {}
+            },
+            {
+              "filename": "chart_timeseries.png",
+              "type": "chart",
+              "description": "Time series of NDVI for Nigeria with the least-squares trend.",
+              "size_bytes": 115972,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/chart_timeseries.png",
+              "metadata": {
+                "timestamps": 230,
+                "units": "index"
+              }
+            },
+            {
+              "filename": "derived_pixel_sample.csv",
+              "type": "csv",
+              "description": "Derived pixel sample (no valid pixels).",
+              "size_bytes": 27,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/derived_pixel_sample.csv",
+              "metadata": {
+                "rows": 1,
+                "columns": [
+                  "note"
+                ]
+              }
+            },
+            {
+              "filename": "final_answer.json",
+              "type": "json",
+              "description": "Final structured analysis result, including the grounded answer and artifact references.",
+              "size_bytes": 62169,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/final_answer.json",
+              "metadata": {}
+            },
+            {
+              "filename": "grid_statistics.csv",
+              "type": "csv",
+              "description": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+              "size_bytes": 78017,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/grid_statistics.csv",
+              "metadata": {
+                "cell_value": "area mean",
+                "snapshots": [
+                  "overall",
+                  "period_end",
+                  "period_start"
+                ]
+              }
+            },
+            {
+              "filename": "manifest.json",
+              "type": "json",
+              "description": "Complete artifact manifest for this analysis.",
+              "size_bytes": 11054,
+              "data_class": "derived",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/manifest.json",
+              "metadata": {}
+            },
+            {
+              "filename": "map_change.png",
+              "type": "map",
+              "description": "Change-detection map: NDVI difference between the last and first calendar year of the record for Nigeria.",
+              "size_bytes": 54363,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/map_change.png",
+              "metadata": {
+                "snapshot": "overall",
+                "units": "index",
+                "min": 0,
+                "max": 0,
+                "change_method": "Per grid cell, the mean of all valid observations in the first calendar year is subtracted from the mean in the last calendar year. No interpolation or gap filling is applied.",
+                "start_period": {
+                  "start": "2021-01-01",
+                  "end": "2021-12-31"
+                },
+                "end_period": {
+                  "start": "2025-01-01",
+                  "end": "2025-12-31"
+                }
+              }
+            },
+            {
+              "filename": "map_last_year.png",
+              "type": "map",
+              "description": "Map of NDVI (period_end) for Nigeria, built from the analysis grid.",
+              "size_bytes": 51731,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/map_last_year.png",
+              "metadata": {
+                "snapshot": "period_end",
+                "units": "index",
+                "min": 0,
+                "max": 0.0001
+              }
+            },
+            {
+              "filename": "map_mean.png",
+              "type": "map",
+              "description": "Map of NDVI (overall) for Nigeria, built from the analysis grid.",
+              "size_bytes": 52206,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/map_mean.png",
+              "metadata": {
+                "snapshot": "overall",
+                "units": "index",
+                "min": 0,
+                "max": 0.0001
+              }
+            },
+            {
+              "filename": "map_study_area.png",
+              "type": "map",
+              "description": "Locator map of the study area boundary and analysis grid for Nigeria.",
+              "size_bytes": 60768,
+              "data_class": "derived",
+              "media_type": "image/png",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/map_study_area.png",
+              "metadata": {
+                "region": "Nigeria",
+                "grid_cells": 120
+              }
+            },
+            {
+              "filename": "original_pixel_sample.csv",
+              "type": "csv",
+              "description": "Original pixel sample (no valid pixels were sampled).",
+              "size_bytes": 27,
+              "data_class": "original",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/original_pixel_sample.csv",
+              "metadata": {
+                "rows": 1,
+                "columns": [
+                  "note"
+                ]
+              }
+            },
+            {
+              "filename": "raster_composite.tif",
+              "type": "geotiff",
+              "description": "Georeferenced GeoTIFF of NDVI (VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI) for Nigeria: per-pixel mean over 2021-01-01 to 2025-12-31 at the native 500 m resolution. This is a derived composite, not a single original acquisition.",
+              "size_bytes": 18262673,
+              "data_class": "derived",
+              "media_type": "image/tiff",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/raster_composite.tif",
+              "metadata": {
+                "dataset_id": "NASA/VIIRS/002/VNP13A1",
+                "band": "NDVI",
+                "units": "index",
+                "scale_factor": 0.0001,
+                "offset": 0,
+                "native_resolution_m": 500,
+                "crs": "EPSG:4326",
+                "temporal_statistic": "mean",
+                "period": "2021-01-01..2025-12-31",
+                "complete": true,
+                "georeferenced": true,
+                "derivation": "Per-pixel mean of the quality-masked NDVI observations between 2021-01-01 and 2025-12-31. Pixel values are already converted to index using scale=0.0001 and offset=0.0; the source DNs are not stored in this raster.",
+                "resolution_preserved": true,
+                "clipped_to_study_area": true,
+                "width": 2675,
+                "height": 2143,
+                "transform": [
+                  0.004491576420597608,
+                  0,
+                  2.667996393834979,
+                  0,
+                  -0.004491576420597608,
+                  13.8924458689084
+                ],
+                "bounds": [
+                  2.667996393834979,
+                  4.266997599567727,
+                  14.682963318933579,
+                  13.8924458689084
+                ],
+                "pixel_size_native": [
+                  0.004491576420597608,
+                  0.004491576420597608
+                ],
+                "dtype": "float32",
+                "nodata": null,
+                "nodata_is_nan": true
+              }
+            },
+            {
+              "filename": "study_area.geojson",
+              "type": "geojson",
+              "description": "Study-area boundary used for Nigeria (declared offline gazetteer bounding box (not an administrative boundary)).",
+              "size_bytes": 897,
+              "data_class": "original",
+              "media_type": "application/json",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/study_area.geojson",
+              "metadata": {}
+            },
+            {
+              "filename": "timeseries.csv",
+              "type": "csv",
+              "description": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+              "size_bytes": 41119,
+              "data_class": "derived",
+              "media_type": "text/csv",
+              "download_url": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/timeseries.csv",
+              "metadata": {
+                "rows": 230,
+                "complete": true
+              }
+            }
+          ],
+          "generated_at": "2026-12-01T06:46:34+00:00"
+        },
+        "sourceDatasets": [
+          {
+            "id": "viirs_ndvi",
+            "datasetKey": "viirs_ndvi",
+            "name": "VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI",
+            "displayName": "VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI",
+            "identifier": "NASA/VIIRS/002/VNP13A1",
+            "band": "NDVI",
+            "units": "index",
+            "provider": "NASA LP DAAC / USGS EROS",
+            "citation": "Didan, K. (2021). VIIRS/NPP Vegetation Indices 16-Day L3 Global 500m SIN Grid V002. NASA EOSDIS LP DAAC. https://doi.org/10.5067/VIIRS/VNP13A1.002",
+            "description": "Didan, K. (2021). VIIRS/NPP Vegetation Indices 16-Day L3 Global 500m SIN Grid V002. NASA EOSDIS LP DAAC. https://doi.org/10.5067/VIIRS/VNP13A1.002",
+            "dateRange": "2021-01-01 – 2025-12-31",
+            "spatialResolution": "500 m",
+            "nativeResolutionM": 500,
+            "temporalResolution": "16-day composite",
+            "accessedVia": "Google Earth Engine",
+            "provenance": "earth_engine"
+          }
+        ],
+        "tables": [
+          {
+            "id": "annual-stats-table",
+            "title": "Annual Summary Statistics",
+            "category": "derived",
+            "description": "Annual area-mean, median, dispersion, and observation counts.",
+            "datasetName": "VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI",
+            "columns": [
+              {
+                "key": "year",
+                "label": "Year",
+                "type": "number"
+              },
+              {
+                "key": "mean",
+                "label": "Mean",
+                "unit": "index",
+                "type": "number"
+              },
+              {
+                "key": "median",
+                "label": "Median",
+                "unit": "index",
+                "type": "number"
+              },
+              {
+                "key": "min",
+                "label": "Min",
+                "unit": "index",
+                "type": "number"
+              },
+              {
+                "key": "max",
+                "label": "Max",
+                "unit": "index",
+                "type": "number"
+              },
+              {
+                "key": "std",
+                "label": "Std Dev",
+                "unit": "index",
+                "type": "number"
+              },
+              {
+                "key": "count",
+                "label": "Observations",
+                "type": "number"
+              }
+            ],
+            "rows": [
+              {
+                "year": 2021,
+                "mean": 0.000048882972735508194,
+                "median": 0.00004864462378369599,
+                "min": 0.00003344597855784627,
+                "max": 0.00006405513535363083,
+                "std": 0.000010138761443125182,
+                "count": 46
+              },
+              {
+                "year": 2022,
+                "mean": 0.00004817158189954226,
+                "median": 0.00004887679552169889,
+                "min": 0.000030642899139080684,
+                "max": 0.00006444501570061238,
+                "std": 0.000010377458728218172,
+                "count": 46
+              },
+              {
+                "year": 2023,
+                "mean": 0.00005015045493002412,
+                "median": 0.00004966459841829533,
+                "min": 0.000034146773298602935,
+                "max": 0.00006476659291342828,
+                "std": 0.000009924561435498,
+                "count": 46
+              },
+              {
+                "year": 2024,
+                "mean": 0.000049132798998045084,
+                "median": 0.00004826819823868795,
+                "min": 0.00003291053996136278,
+                "max": 0.0000651830638442261,
+                "std": 0.000010471639455121595,
+                "count": 46
+              },
+              {
+                "year": 2025,
+                "mean": 0.00004940217490241428,
+                "median": 0.000048718172703826206,
+                "min": 0.00003592702013204808,
+                "max": 0.00006458028345247484,
+                "std": 0.000009756590931036722,
+                "count": 46
+              }
+            ]
+          }
+        ],
+        "artifacts": [
+          {
+            "filename": "original_pixel_sample.csv",
+            "label": "Original pixel sample (no valid pixels were sampled).",
+            "description": "Original pixel sample (no valid pixels were sampled).",
+            "category": "source",
+            "dataClass": "original",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 27,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/original_pixel_sample.csv",
+            "metadata": {
+              "rows": 1,
+              "columns": [
+                "note"
+              ]
+            }
+          },
+          {
+            "filename": "derived_pixel_sample.csv",
+            "label": "Derived pixel sample (no valid pixels).",
+            "description": "Derived pixel sample (no valid pixels).",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 27,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/derived_pixel_sample.csv",
+            "metadata": {
+              "rows": 1,
+              "columns": [
+                "note"
+              ]
+            }
+          },
+          {
+            "filename": "timeseries.csv",
+            "label": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+            "description": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 41119,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/timeseries.csv",
+            "metadata": {
+              "rows": 230,
+              "complete": true
+            }
+          },
+          {
+            "filename": "grid_statistics.csv",
+            "label": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+            "description": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 78017,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/grid_statistics.csv",
+            "metadata": {
+              "cell_value": "area mean",
+              "snapshots": [
+                "overall",
+                "period_end",
+                "period_start"
+              ]
+            }
+          },
+          {
+            "filename": "change_detection.csv",
+            "label": "Per-cell change between the first and last calendar year of the record (2021-01-01 vs 2025-12-31).",
+            "description": "Per-cell change between the first and last calendar year of the record (2021-01-01 vs 2025-12-31).",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "csv",
+            "format": "csv",
+            "sizeBytes": 1277,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/change_detection.csv",
+            "metadata": {
+              "units": "index",
+              "cells_compared": 117
+            }
+          },
+          {
+            "filename": "raster_composite.tif",
+            "label": "Georeferenced GeoTIFF of NDVI (VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI) for Nigeria: per-pixel mean over 2021-01-01 to 2025-12-31 at the native 500 m resolution. This is a derived composite, not a single original acquisition.",
+            "description": "Georeferenced GeoTIFF of NDVI (VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI) for Nigeria: per-pixel mean over 2021-01-01 to 2025-12-31 at the native 500 m resolution. This is a derived composite, not a single original acquisition.",
+            "category": "spatial",
+            "dataClass": "derived",
+            "group": "geotiff",
+            "format": "geotiff",
+            "sizeBytes": 18262673,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/raster_composite.tif",
+            "metadata": {
+              "dataset_id": "NASA/VIIRS/002/VNP13A1",
+              "band": "NDVI",
+              "units": "index",
+              "scale_factor": 0.0001,
+              "offset": 0,
+              "native_resolution_m": 500,
+              "crs": "EPSG:4326",
+              "temporal_statistic": "mean",
+              "period": "2021-01-01..2025-12-31",
+              "complete": true,
+              "georeferenced": true,
+              "derivation": "Per-pixel mean of the quality-masked NDVI observations between 2021-01-01 and 2025-12-31. Pixel values are already converted to index using scale=0.0001 and offset=0.0; the source DNs are not stored in this raster.",
+              "resolution_preserved": true,
+              "clipped_to_study_area": true,
+              "width": 2675,
+              "height": 2143,
+              "transform": [
+                0.004491576420597608,
+                0,
+                2.667996393834979,
+                0,
+                -0.004491576420597608,
+                13.8924458689084
+              ],
+              "bounds": [
+                2.667996393834979,
+                4.266997599567727,
+                14.682963318933579,
+                13.8924458689084
+              ],
+              "pixel_size_native": [
+                0.004491576420597608,
+                0.004491576420597608
+              ],
+              "dtype": "float32",
+              "nodata": null,
+              "nodata_is_nan": true
+            }
+          },
+          {
+            "filename": "analysis_grid.geojson",
+            "label": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+            "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+            "category": "spatial",
+            "dataClass": "derived",
+            "group": "geojson",
+            "format": "geojson",
+            "sizeBytes": 98036,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/analysis_grid.geojson",
+            "metadata": {}
+          },
+          {
+            "filename": "study_area.geojson",
+            "label": "Study-area boundary used for Nigeria (declared offline gazetteer bounding box (not an administrative boundary)).",
+            "description": "Study-area boundary used for Nigeria (declared offline gazetteer bounding box (not an administrative boundary)).",
+            "category": "source",
+            "dataClass": "original",
+            "group": "geojson",
+            "format": "geojson",
+            "sizeBytes": 897,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/study_area.geojson",
+            "metadata": {}
+          },
+          {
+            "filename": "analysis_statistics.json",
+            "label": "All deterministic analytical results for this analysis, as computed by the engine.",
+            "description": "All deterministic analytical results for this analysis, as computed by the engine.",
+            "category": "derived",
+            "dataClass": "derived",
+            "group": "json",
+            "format": "json",
+            "sizeBytes": 20242,
+            "downloadUrl": "https://lumens-9vsn.onrender.com/api/v1/analyses/e9c676bc54d043bfb6774001eccd5e64/artifacts/analysis_statistics.json",
+            "metadata": {}
+          }
+        ],
+        "methodology": {
+          "datasetsSelected": [
+            {
+              "name": "VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI",
+              "displayName": "VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI",
+              "identifier": "NASA/VIIRS/002/VNP13A1",
+              "rationale": "Rule-based planner: the variable was identified from explicit terminology in the question, and the dataset was chosen from the registry preference list for that variable.",
+              "coverage": "2021-01-01 – 2025-12-31",
+              "resolution": "500 m"
+            }
+          ],
+          "variablesAnalysed": [
+            {
+              "name": "vegetation index ndvi",
+              "symbol": "NDVI",
+              "unit": "index",
+              "description": "Normalized Difference Vegetation Index (500 m, 16-day best pixel)."
+            }
+          ],
+          "processingSteps": [
+            {
+              "title": "Dataset selection from the verified registry (no LLM invention of dataset IDs or bands)."
+            },
+            {
+              "title": "Study-area resolution through administrative boundaries or user geometry."
+            },
+            {
+              "title": "Retrieval with dataset-specific quality masking at native resolution."
+            },
+            {
+              "title": "Preservation of source digital numbers alongside documented conversions."
+            },
+            {
+              "title": "Deterministic statistics, trend tests and spatial analysis in Python."
+            },
+            {
+              "title": "Map and chart rendering from the same computed results."
+            },
+            {
+              "title": "Language-model interpretation restricted to the computed numbers."
+            }
+          ],
+          "statisticalMethods": [
+            {
+              "name": "Quality Filtering (moderate)",
+              "explanation": "Quality filtering is applied to the imagery before any statistic is computed."
+            },
+            {
+              "name": "Spatial Grid Aggregation",
+              "explanation": "area mean of valid pixels at the dataset's native resolution"
+            }
+          ],
+          "calculations": [
+            {
+              "formula": "ndvi = DN * 0.0001",
+              "description": "Earth Engine does not rescale VNP13A1 NDVI, so the 0.0001 factor is applied here."
+            }
+          ],
+          "assumptions": [],
+          "limitations": [
+            "NDVI is a greenness index, not vegetation cover, biomass or health in a clinical sense.",
+            "Saturates over dense canopy; EVI is preferable there.",
+            "16-day best-pixel composite mixes observation dates within each period.",
+            "Successor to MODIS MOD13Q1; do not combine the two series without documenting the sensor change.",
+            "Reduction scale coarsened from 500 m to 1,188 m to keep the 1,410,564 km2 study area inside the 1,000,000-pixel reduction budget.",
+            "The Mann-Kendall test did not detect a statistically significant monotonic trend at the 95% level for the area-mean series.",
+            "Grid-cell values are area means; they smooth sub-cell variability and cannot resolve features finer than the native resolution."
+          ],
+          "rawSections": [
+            {
+              "key": "pipeline",
+              "title": "Execution Pipeline",
+              "content": [
+                "1. Dataset selection from the verified registry (no LLM invention of dataset IDs or bands).",
+                "2. Study-area resolution through administrative boundaries or user geometry.",
+                "3. Retrieval with dataset-specific quality masking at native resolution.",
+                "4. Preservation of source digital numbers alongside documented conversions.",
+                "5. Deterministic statistics, trend tests and spatial analysis in Python.",
+                "6. Map and chart rendering from the same computed results.",
+                "7. Language-model interpretation restricted to the computed numbers."
+              ]
+            },
+            {
+              "key": "dataset",
+              "title": "Dataset Specification",
+              "content": {
+                "key": "viirs_ndvi",
+                "ee_dataset_id": "NASA/VIIRS/002/VNP13A1",
+                "name": "VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI",
+                "provider": "NASA LP DAAC / USGS EROS",
+                "citation": "Didan, K. (2021). VIIRS/NPP Vegetation Indices 16-Day L3 Global 500m SIN Grid V002. NASA EOSDIS LP DAAC. https://doi.org/10.5067/VIIRS/VNP13A1.002",
+                "band": "NDVI",
+                "band_description": "Normalized Difference Vegetation Index (500 m, 16-day best pixel).",
+                "native_resolution_m": 500,
+                "temporal_resolution": "16-day composite"
+              }
+            },
+            {
+              "key": "conversion",
+              "title": "Unit & Scale Conversion",
+              "content": {
+                "raw_units": "index",
+                "scale_factor": 0.0001,
+                "offset": 0,
+                "formula": "ndvi = DN * 0.0001",
+                "note": "Earth Engine does not rescale VNP13A1 NDVI, so the 0.0001 factor is applied here.",
+                "applied": "Applied once in the engine before any statistic, and recorded with every derived value."
+              }
+            },
+            {
+              "key": "quality_control",
+              "title": "Quality Control & Filtering",
+              "content": {
+                "strictness": "moderate",
+                "applied": true,
+                "rules": [
+                  {
+                    "band": "VI_Quality",
+                    "bits": [
+                      0,
+                      1
+                    ],
+                    "accepted_values": [
+                      0,
+                      1
+                    ],
+                    "strictness": "moderate",
+                    "description": "VNP13A1 VI_Quality MODLAND QA bits 0-1. 0 = VI produced, good quality; 1 = produced, check other QA; 2 = probably cloudy; 3 = not produced."
+                  }
+                ],
+                "note": "Quality filtering is applied to the imagery before any statistic is computed."
+              }
+            },
+            {
+              "key": "spatial_processing",
+              "title": "Spatial Processing & Grid",
+              "content": {
+                "study_area": "Nigeria",
+                "boundary_source": "declared offline gazetteer bounding box (not an administrative boundary)",
+                "region_area_km2": 1410563.975,
+                "grid_cells": 120,
+                "grid_cells_with_data": 117,
+                "cell_values": "area mean of valid pixels at the dataset's native resolution",
+                "resampling": "none inside a cell; cells are aggregation units, not resampled rasters",
+                "resolution_preserved": true
+              }
+            },
+            {
+              "key": "temporal_processing",
+              "title": "Temporal Aggregation",
+              "content": {
+                "requested_period": [
+                  "2021-01-01",
+                  "2025-12-31"
+                ],
+                "used_period": [
+                  "2021-01-01",
+                  "2025-12-31"
+                ],
+                "timestamps_used": 230,
+                "aggregation": "area mean per timestamp, then requested statistics",
+                "gap_handling": "missing timestamps are excluded, never interpolated or filled"
+              }
+            },
+            {
+              "key": "statistics",
+              "title": "Descriptive Statistics",
+              "content": {
+                "descriptive": "count, mean, median, standard deviation, min, max, percentiles, IQR",
+                "confidence_interval": "95% interval of the mean using the normal approximation"
+              }
+            },
+            {
+              "key": "trend",
+              "title": "Trend Analysis",
+              "content": {
+                "method": "mann_kendall_on_harmonic_residuals",
+                "mann_kendall": "two-sided Mann-Kendall with tie and lag-1 autocorrelation correction, applied to the residuals of the harmonic fit rather than the raw seasonal series",
+                "seasonal_adjustment": "annual and semi-annual harmonics fitted by least squares and removed before the trend test and Sen's slope, so the result describes multi-year change rather than the annual cycle",
+                "sens_slope": "median of pairwise slopes, per step and per year",
+                "linear_trend": "ordinary least squares against decimal year, reported for interpretability",
+                "change_point": "Pettitt test when at least 6 observations exist"
+              }
+            },
+            {
+              "key": "visualisation",
+              "title": "Visualisation & Cartography",
+              "content": {
+                "outputs": [
+                  "charts",
+                  "maps",
+                  "statistics"
+                ],
+                "map_basis": "the analysis grid computed by the engine, not a separate visualisation pipeline",
+                "chart_basis": "the same series and statistics returned in this payload"
+              }
+            },
+            {
+              "key": "comparison_regions",
+              "title": "Comparison Regions",
+              "content": 0
+            },
+            {
+              "key": "provenance",
+              "title": "Data Provenance",
+              "content": "earth_engine"
+            },
+            {
+              "key": "synthetic_data",
+              "title": "Synthetic Data Notice",
+              "content": false
+            },
+            {
+              "key": "interpretation",
+              "title": "Interpretation & Grounding",
+              "content": {
+                "source": "deterministic",
+                "methodology_summary": "VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI (NASA/VIIRS/002/VNP13A1) band NDVI was retrieved from Google Earth Engine for Nigeria between 2021-01-01 and 2025-12-31. The product's documented scale factor (0.0001) and offset (0.0) were applied once, before any statistic, and the source digital numbers were preserved alongside the converted values. Quality filtering used moderate rules (VI_Quality). Spatial statistics are area means over a regular grid at the product's native resolution; no resampling, interpolation or gap filling was applied. Trends use Mann-Kendall with a tie and autocorrelation correction, Sen's slope, and an ordinary least squares slope for interpretation.",
+                "grounding_check": {
+                  "numbers_checked": 58,
+                  "unverified_numbers": [],
+                  "grounded": true,
+                  "allowed_display_offsets": [
+                    0
+                  ],
+                  "note": "Each number in the answer must equal a computed value, or a correct rounding of one at the precision stated in the answer, allowing only the documented display conversions. Values that merely happen to be close are reported as unverified."
+                },
+                "llm_used": false
+              }
+            }
+          ]
+        },
+        "statistics": {
+          "descriptive": {
+            "units": "index",
+            "dataset": "viirs_ndvi",
+            "band": "NDVI",
+            "temporal": {
+              "description": "Statistics over the area-mean time series (one value per observation timestamp).",
+              "count": 230,
+              "mean": 0,
+              "median": 0,
+              "std": 0,
+              "min": 0,
+              "max": 0.0001,
+              "range": 0,
+              "p05": 0,
+              "p25": 0,
+              "p75": 0.0001,
+              "p95": 0.0001,
+              "iqr": 0,
+              "skewness": 0.0538,
+              "standard_error": 0,
+              "mean_ci95": [
+                0,
+                0.0001
+              ],
+              "first_timestamp": "2021-01-01",
+              "last_timestamp": "2025-12-27",
+              "timestamps": 230,
+              "total_pixels_observed": 211014730
+            },
+            "spatial": {
+              "description": "Statistics over the analysis grid: one mean value per grid cell for the overall period.",
+              "grid_cells_reported": 117,
+              "count": 117,
+              "mean": 0,
+              "median": 0,
+              "std": 0,
+              "min": 0,
+              "max": 0.0001,
+              "range": 0.0001,
+              "p05": 0,
+              "p25": 0,
+              "p75": 0.0001,
+              "p95": 0.0001,
+              "iqr": 0,
+              "skewness": 0.1293,
+              "standard_error": 0,
+              "mean_ci95": [
+                0,
+                0.0001
+              ],
+              "cell_size_km": 108.345,
+              "coverage": {
+                "grid_cells_total": 120,
+                "grid_cells_with_valid_data": 117,
+                "fraction_with_valid_data": 0.975,
+                "note": "Grid cells without valid data (cloud, quality flags, outside the product footprint) are excluded from statistics rather than filled."
+              }
+            }
+          },
+          "trend": {
+            "available": true,
+            "units": "index",
+            "observations": 230,
+            "mann_kendall": {
+              "available": true,
+              "test": "Mann-Kendall trend test, two-sided, with tie and lag-1 autocorrelation correction",
+              "n": 230,
+              "s_statistic": 2305,
+              "tau": 0.08752610594266186,
+              "z": 0.9328484574076885,
+              "p_value": 0.35089821778291946,
+              "variance_s": 1360641.6666666667,
+              "variance_s_autocorrelation_corrected": 6100181.461147615,
+              "lag1_autocorrelation": 0.6437181176578898,
+              "direction": "increasing",
+              "verdict": "not statistically significant at the 95% level (p >= 0.05)",
+              "significant_at_95": false,
+              "significant_at_99": false
+            },
+            "trend_method": "mann_kendall_on_harmonic_residuals",
+            "seasonality": {
+              "handled": true,
+              "method": "Least-squares fit of annual and semi-annual harmonics (intercept plus cos/sin at 1 and 2 cycles per year); residuals retain the trend and are tested separately.",
+              "annual_amplitude": 0.000013805896773934417,
+              "semiannual_amplitude": 0.0000020949591694799296,
+              "variance_explained_by_seasonality": 0.9648028111124062,
+              "note": "The record is sub-annual, so the annual and semi-annual harmonics were fitted and removed. The Mann-Kendall test and Sen's slope are computed on the residuals, so they describe the long-term change rather than the seasonal cycle."
+            },
+            "unseasonal_mann_kendall": {
+              "available": true,
+              "test": "Mann-Kendall trend test, two-sided, with tie and lag-1 autocorrelation correction",
+              "n": 230,
+              "s_statistic": 3103,
+              "tau": 0.1178279855705335,
+              "z": 0.3727537812598419,
+              "p_value": 0.709331704780308,
+              "variance_s": 1360641.6666666667,
+              "variance_s_autocorrelation_corrected": 69253140.33494598,
+              "lag1_autocorrelation": 0.9758866361650442,
+              "direction": "increasing",
+              "verdict": "not statistically significant at the 95% level (p >= 0.05)",
+              "significant_at_95": false,
+              "significant_at_99": false,
+              "note": "Reported for comparison only. This test was run on the raw seasonal series, so a non-significant result here does not contradict the seasonal analysis."
+            },
+            "sens_slope": {
+              "available": true,
+              "estimator": "Sen's slope (median of pairwise slopes)",
+              "slope_per_step": 1.4192991947273554e-7,
+              "slope_per_year": 1.4192991947273554e-7,
+              "slope_ci95_per_step": [
+                1.6297492816993667e-9,
+                2.8451089635447055e-7
+              ],
+              "slope_ci95_per_year": [
+                1.6297492816993667e-9,
+                2.8451089635447055e-7
+              ],
+              "time_axis": "decimal years",
+              "n": 230,
+              "basis": "seasonally adjusted residuals",
+              "units": "index/year",
+              "note": "Absolute change is measured on the seasonally adjusted series; add the seasonal climatology back for absolute values."
+            },
+            "linear_trend": {
+              "available": true,
+              "method": "ordinary least squares of the observation value against decimal year",
+              "slope_per_year": 0.0000010923026319596602,
+              "intercept": -0.0021611185288530114,
+              "units": "index/year",
+              "n": 230,
+              "r_squared": 0.024637145272108363,
+              "std_error_per_year": 4.5515935204498437e-7,
+              "p_value": 0.016402927338163065,
+              "slope_ci95_per_year": [
+                1.9544608741719609e-7,
+                0.000001989159176502124
+              ],
+              "note": "The linear trend assumes independent residuals; it is reported alongside the non-parametric tests."
+            },
+            "change_point": {
+              "available": true,
+              "test": "Pettitt change-point test (non-parametric, rank based)",
+              "change_index": 109,
+              "change_point": "2023-05-17",
+              "u_statistic": -1462,
+              "p_value": 0.700232459919958,
+              "significant_at_95": false,
+              "mean_before": 0.0000471646645218388,
+              "mean_after": 0.00005096605118343579,
+              "verdict": "no significant change point detected at the 95% level"
+            },
+            "annual_means": [
+              {
+                "year": 2021,
+                "mean": 0.000048882972735508194,
+                "median": 0.00004864462378369599,
+                "std": 0.000010138761443125182,
+                "min": 0.00003344597855784627,
+                "max": 0.00006405513535363083,
+                "count": 46,
+                "months_observed": 12
+              },
+              {
+                "year": 2022,
+                "mean": 0.00004817158189954226,
+                "median": 0.00004887679552169889,
+                "std": 0.000010377458728218172,
+                "min": 0.000030642899139080684,
+                "max": 0.00006444501570061238,
+                "count": 46,
+                "months_observed": 12
+              },
+              {
+                "year": 2023,
+                "mean": 0.00005015045493002412,
+                "median": 0.00004966459841829533,
+                "std": 0.000009924561435498,
+                "min": 0.000034146773298602935,
+                "max": 0.00006476659291342828,
+                "count": 46,
+                "months_observed": 12
+              },
+              {
+                "year": 2024,
+                "mean": 0.000049132798998045084,
+                "median": 0.00004826819823868795,
+                "std": 0.000010471639455121595,
+                "min": 0.00003291053996136278,
+                "max": 0.0000651830638442261,
+                "count": 46,
+                "months_observed": 12
+              },
+              {
+                "year": 2025,
+                "mean": 0.00004940217490241428,
+                "median": 0.000048718172703826206,
+                "std": 0.000009756590931036722,
+                "min": 0.00003592702013204808,
+                "max": 0.00006458028345247484,
+                "count": 46,
+                "months_observed": 12
+              }
+            ],
+            "assumptions": [
+              "Mann-Kendall tests a monotonic trend without assuming normality.",
+              "The variance is corrected for ties and for lag-1 autocorrelation.",
+              "Sen's slope is the median of pairwise slopes and is robust to outliers.",
+              "Ordinary least squares is reported for interpretability, not as the primary test.",
+              "The sampling interval is 16 days; serial correlation is expected and is accounted for."
+            ],
+            "first_vs_last_year": {
+              "first_year": 2021,
+              "first_year_mean": 0,
+              "last_year": 2025,
+              "last_year_mean": 0,
+              "absolute_change": 0,
+              "years_apart": 4,
+              "units": "index"
+            }
+          },
+          "change": {
+            "available": true,
+            "method": "Per grid cell, the mean of all valid observations in the first calendar year is subtracted from the mean in the last calendar year. No interpolation or gap filling is applied.",
+            "units": "index",
+            "start_period": {
+              "start": "2021-01-01",
+              "end": "2021-12-31"
+            },
+            "end_period": {
+              "start": "2025-01-01",
+              "end": "2025-12-31"
+            },
+            "cells_compared": 117,
+            "cells_increasing": 76,
+            "cells_decreasing": 41,
+            "summary": {
+              "count": 117,
+              "mean": 0,
+              "median": 0,
+              "std": 0,
+              "min": 0,
+              "max": 0,
+              "range": 0,
+              "p05": 0,
+              "p25": 0,
+              "p75": 0,
+              "p95": 0,
+              "iqr": 0,
+              "skewness": -2.1187,
+              "standard_error": 0
+            },
+            "largest_increases": [
+              {
+                "cell_id": "r000c004",
+                "latitude": 4.751,
+                "longitude": 7.17375,
+                "start_value": 0.0001,
+                "end_value": 0.0001,
+                "change": 0,
+                "percent_change": 12.64,
+                "units": "index"
+              },
+              {
+                "cell_id": "r008c003",
+                "latitude": 12.447,
+                "longitude": 6.172917,
+                "start_value": 0,
+                "end_value": 0,
+                "change": 0,
+                "percent_change": 14.15,
+                "units": "index"
+              },
+              {
+                "cell_id": "r008c011",
+                "latitude": 12.447,
+                "longitude": 14.179583,
+                "start_value": 0,
+                "end_value": 0,
+                "change": 0,
+                "percent_change": 12.43,
+                "units": "index"
+              },
+              {
+                "cell_id": "r009c003",
+                "latitude": 13.409,
+                "longitude": 6.172917,
+                "start_value": 0,
+                "end_value": 0,
+                "change": 0,
+                "percent_change": 14.85,
+                "units": "index"
+              },
+              {
+                "cell_id": "r008c004",
+                "latitude": 12.447,
+                "longitude": 7.17375,
+                "start_value": 0,
+                "end_value": 0,
+                "change": 0,
+                "percent_change": 11.13,
+                "units": "index"
+              },
+              {
+                "cell_id": "r001c004",
+                "latitude": 5.713,
+                "longitude": 7.17375,
+                "start_value": 0.0001,
+                "end_value": 0.0001,
+                "change": 0,
+                "percent_change": 6.07,
+                "units": "index"
+              },
+              {
+                "cell_id": "r000c005",
+                "latitude": 4.751,
+                "longitude": 8.174583,
+                "start_value": 0.0001,
+                "end_value": 0.0001,
+                "change": 0,
+                "percent_change": 6.06,
+                "units": "index"
+              },
+              {
+                "cell_id": "r009c002",
+                "latitude": 13.409,
+                "longitude": 5.172083,
+                "start_value": 0,
+                "end_value": 0,
+                "change": 0,
+                "percent_change": 12.84,
+                "units": "index"
+              },
+              {
+                "cell_id": "r009c004",
+                "latitude": 13.409,
+                "longitude": 7.17375,
+                "start_value": 0,
+                "end_value": 0,
+                "change": 0,
+                "percent_change": 11.27,
+                "units": "index"
+              },
+              {
+                "cell_id": "r007c011",
+                "latitude": 11.485,
+                "longitude": 14.179583,
+                "start_value": 0,
+                "end_value": 0,
+                "change": 0,
+                "percent_change": 8.04,
+                "units": "index"
+              }
+            ],
+            "largest_decreases": [
+              {
+                "cell_id": "r001c001",
+                "latitude": 5.713,
+                "longitude": 4.17125,
+                "start_value": 0,
+                "end_value": 0,
+                "change": 0,
+                "percent_change": -45.02,
+                "units": "index"
+              },
+              {
+                "cell_id": "r005c003",
+                "latitude": 9.561,
+                "longitude": 6.172917,
+                "start_value": 0,
+                "end_value": 0,
+                "change": 0,
+                "percent_change": -7.11,
+                "units": "index"
+              },
+              {
+                "cell_id": "r004c004",
+                "latitude": 8.599,
+                "longitude": 7.17375,
+                "start_value": 0.0001,
+                "end_value": 0,
+                "change": 0,
+                "percent_change": -5.09,
+                "units": "index"
+              },
+              {
+                "cell_id": "r005c001",
+                "latitude": 9.561,
+                "longitude": 4.17125,
+                "start_value": 0,
+                "end_value": 0,
+                "change": 0,
+                "percent_change": -5.03,
+                "units": "index"
+              },
+              {
+                "cell_id": "r005c002",
+                "latitude": 9.561,
+                "longitude": 5.172083,
+                "start_value": 0,
+                "end_value": 0,
+                "change": 0,
+                "percent_change": -5.12,
+                "units": "index"
+              },
+              {
+                "cell_id": "r004c001",
+                "latitude": 8.599,
+                "longitude": 4.17125,
+                "start_value": 0.0001,
+                "end_value": 0.0001,
+                "change": 0,
+                "percent_change": -3.53,
+                "units": "index"
+              },
+              {
+                "cell_id": "r004c003",
+                "latitude": 8.599,
+                "longitude": 6.172917,
+                "start_value": 0.0001,
+                "end_value": 0,
+                "change": 0,
+                "percent_change": -3.91,
+                "units": "index"
+              },
+              {
+                "cell_id": "r004c002",
+                "latitude": 8.599,
+                "longitude": 5.172083,
+                "start_value": 0.0001,
+                "end_value": 0.0001,
+                "change": 0,
+                "percent_change": -3.41,
+                "units": "index"
+              },
+              {
+                "cell_id": "r005c000",
+                "latitude": 9.561,
+                "longitude": 3.170417,
+                "start_value": 0.0001,
+                "end_value": 0.0001,
+                "change": 0,
+                "percent_change": -3.27,
+                "units": "index"
+              },
+              {
+                "cell_id": "r005c004",
+                "latitude": 9.561,
+                "longitude": 7.17375,
+                "start_value": 0,
+                "end_value": 0,
+                "change": 0,
+                "percent_change": -3.39,
+                "units": "index"
+              }
+            ],
+            "spatial_path": "change_detection.csv"
+          },
+          "anomaly": {
+            "available": false,
+            "not_requested": true,
+            "reason": "The analysis plan did not request 'anomaly' for this question."
+          },
+          "ranking": {
+            "available": false,
+            "not_requested": true,
+            "reason": "The analysis plan did not request 'zonal_ranking' for this question."
+          },
+          "hotspot": {
+            "available": false,
+            "not_requested": true,
+            "reason": "The analysis plan did not request 'hotspot_ranking' for this question."
+          },
+          "distribution": {
+            "available": true,
+            "units": "index",
+            "histogram": [
+              {
+                "bin_start": 0,
+                "bin_end": 0,
+                "count": 8
+              },
+              {
+                "bin_start": 0,
+                "bin_end": 0,
+                "count": 12
+              },
+              {
+                "bin_start": 0,
+                "bin_end": 0,
+                "count": 13
+              },
+              {
+                "bin_start": 0,
+                "bin_end": 0,
+                "count": 14
+              },
+              {
+                "bin_start": 0,
+                "bin_end": 0,
+                "count": 13
+              },
+              {
+                "bin_start": 0,
+                "bin_end": 0.0001,
+                "count": 12
+              },
+              {
+                "bin_start": 0.0001,
+                "bin_end": 0.0001,
+                "count": 8
+              },
+              {
+                "bin_start": 0.0001,
+                "bin_end": 0.0001,
+                "count": 15
+              },
+              {
+                "bin_start": 0.0001,
+                "bin_end": 0.0001,
+                "count": 10
+              },
+              {
+                "bin_start": 0.0001,
+                "bin_end": 0.0001,
+                "count": 7
+              },
+              {
+                "bin_start": 0.0001,
+                "bin_end": 0.0001,
+                "count": 5
+              }
+            ],
+            "statistics": {
+              "count": 117,
+              "mean": 0,
+              "median": 0,
+              "std": 0,
+              "min": 0,
+              "max": 0.0001,
+              "range": 0.0001,
+              "p05": 0,
+              "p25": 0,
+              "p75": 0.0001,
+              "p95": 0.0001,
+              "iqr": 0,
+              "skewness": 0.1293,
+              "standard_error": 0
+            }
+          },
+          "monthly_climatology": [
+            {
+              "month": 1,
+              "month_name": "January",
+              "mean": 0.00003817955623686184,
+              "median": 0.00003834316001585836,
+              "std": 0.0000020220654326730435,
+              "min": 0.00003291053996136278,
+              "max": 0.000041338221126796334,
+              "count": 20
+            },
+            {
+              "month": 2,
+              "month_name": "February",
+              "mean": 0.00003498659726585977,
+              "median": 0.00003469180315855905,
+              "std": 0.0000014929709976691345,
+              "min": 0.00003213364243426885,
+              "max": 0.000037651407687978614,
+              "count": 20
+            },
+            {
+              "month": 3,
+              "month_name": "March",
+              "mean": 0.00003701943614846073,
+              "median": 0.00003749800040556317,
+              "std": 0.0000024632852203265756,
+              "min": 0.000030642899139080684,
+              "max": 0.00003980384895252061,
+              "count": 20
+            },
+            {
+              "month": 4,
+              "month_name": "April",
+              "mean": 0.000041799770624389575,
+              "median": 0.000041947547259264974,
+              "std": 0.000002049493536376861,
+              "min": 0.000037052782216997626,
+              "max": 0.000045374048707930006,
+              "count": 16
+            },
+            {
+              "month": 5,
+              "month_name": "May",
+              "mean": 0.00004726029750070605,
+              "median": 0.00004675555764887821,
+              "std": 0.000001754717137771043,
+              "min": 0.000044487487335129793,
+              "max": 0.000050161656809442835,
+              "count": 19
+            },
+            {
+              "month": 6,
+              "month_name": "June",
+              "mean": 0.00005286288958367208,
+              "median": 0.000052781179731649954,
+              "std": 0.000002037063320328281,
+              "min": 0.00004943315378718639,
+              "max": 0.00005779106719044866,
+              "count": 20
+            },
+            {
+              "month": 7,
+              "month_name": "July",
+              "mean": 0.00005590201923660039,
+              "median": 0.00005655487352019727,
+              "std": 0.0000036741473087577826,
+              "min": 0.000044985959588803536,
+              "max": 0.000059619316457888546,
+              "count": 20
+            },
+            {
+              "month": 8,
+              "month_name": "August",
+              "mean": 0.00006220117677581833,
+              "median": 0.0000624512411569707,
+              "std": 0.0000020279280364324698,
+              "min": 0.00005683776476603706,
+              "max": 0.00006504808128748571,
+              "count": 20
+            },
+            {
+              "month": 9,
+              "month_name": "September",
+              "mean": 0.00006391083147190502,
+              "median": 0.0000639355779156281,
+              "std": 7.012215475731113e-7,
+              "min": 0.00006196150918623626,
+              "max": 0.00006498142606971364,
+              "count": 20
+            },
+            {
+              "month": 10,
+              "month_name": "October",
+              "mean": 0.00006064189056521229,
+              "median": 0.00006018291103413995,
+              "std": 0.0000023704747697895324,
+              "min": 0.00005632078526858525,
+              "max": 0.0000651830638442261,
+              "count": 16
+            },
+            {
+              "month": 11,
+              "month_name": "November",
+              "mean": 0.00005222106100831171,
+              "median": 0.00005182417748554237,
+              "std": 0.0000027211520417385393,
+              "min": 0.00004838327133636237,
+              "max": 0.000057008482108375825,
+              "count": 19
+            },
+            {
+              "month": 12,
+              "month_name": "December",
+              "mean": 0.00004367883571630157,
+              "median": 0.000043748225762500574,
+              "std": 0.000002145449540033538,
+              "min": 0.000040002347546138394,
+              "max": 0.00004834009188870024,
+              "count": 20
+            }
+          ],
+          "annual_aggregation": [
+            {
+              "year": 2021,
+              "mean": 0.000048882972735508194,
+              "median": 0.00004864462378369599,
+              "std": 0.000010138761443125182,
+              "min": 0.00003344597855784627,
+              "max": 0.00006405513535363083,
+              "count": 46,
+              "months_observed": 12
+            },
+            {
+              "year": 2022,
+              "mean": 0.00004817158189954226,
+              "median": 0.00004887679552169889,
+              "std": 0.000010377458728218172,
+              "min": 0.000030642899139080684,
+              "max": 0.00006444501570061238,
+              "count": 46,
+              "months_observed": 12
+            },
+            {
+              "year": 2023,
+              "mean": 0.00005015045493002412,
+              "median": 0.00004966459841829533,
+              "std": 0.000009924561435498,
+              "min": 0.000034146773298602935,
+              "max": 0.00006476659291342828,
+              "count": 46,
+              "months_observed": 12
+            },
+            {
+              "year": 2024,
+              "mean": 0.000049132798998045084,
+              "median": 0.00004826819823868795,
+              "std": 0.000010471639455121595,
+              "min": 0.00003291053996136278,
+              "max": 0.0000651830638442261,
+              "count": 46,
+              "months_observed": 12
+            },
+            {
+              "year": 2025,
+              "mean": 0.00004940217490241428,
+              "median": 0.000048718172703826206,
+              "std": 0.000009756590931036722,
+              "min": 0.00003592702013204808,
+              "max": 0.00006458028345247484,
+              "count": 46,
+              "months_observed": 12
+            }
+          ],
+          "monthly_precipitation_totals": [],
+          "class_composition": {
+            "available": false,
+            "reason": "viirs_ndvi is a continuous variable, so class composition does not apply."
+          },
+          "class_change": {
+            "available": false,
+            "reason": "viirs_ndvi is a continuous variable, so class change does not apply."
+          },
+          "regional_comparison": null,
+          "retrieval": {
+            "dataset_id": "NASA/VIIRS/002/VNP13A1",
+            "dataset_key": "viirs_ndvi",
+            "band": "NDVI",
+            "units": "index",
+            "requested_start": "2021-01-01",
+            "requested_end": "2025-12-31",
+            "used_start": "2021-01-01",
+            "used_end": "2025-12-31",
+            "date_notes": [
+              "Reduction scale coarsened from 500 m to 1,188 m to keep the 1,410,564 km2 study area inside the 1,000,000-pixel reduction budget."
+            ],
+            "native_scale_m": 500,
+            "analysis_scale_m": 1187.6716610798578,
+            "tile_scale": 8,
+            "scale_factor": 0.0001,
+            "offset": 0,
+            "value_conversion": "ndvi = DN * 0.0001",
+            "quality_level": "moderate",
+            "grid_cells": 120,
+            "region": {
+              "label": "Nigeria",
+              "source": "declared offline gazetteer bounding box (not an administrative boundary)",
+              "admin_level": 0,
+              "admin_name": "Nigeria",
+              "country": "Nigeria",
+              "area_km2": 1410563.975,
+              "bounds": {
+                "west": 2.67,
+                "south": 4.27,
+                "east": 14.68,
+                "north": 13.89
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      2.67,
+                      4.27
+                    ],
+                    [
+                      14.68,
+                      4.27
+                    ],
+                    [
+                      14.68,
+                      13.89
+                    ],
+                    [
+                      2.67,
+                      13.89
+                    ],
+                    [
+                      2.67,
+                      4.27
+                    ]
+                  ]
+                ]
+              },
+              "notes": []
+            },
+            "spatial_resolution_preserved": true,
+            "scenes_available": 230,
+            "scenes_without_valid_pixels": 0,
+            "snapshots": {
+              "overall": {
+                "start": "2021-01-01",
+                "end": "2025-12-31"
+              },
+              "period_start": {
+                "start": "2021-01-01",
+                "end": "2021-12-31"
+              },
+              "period_end": {
+                "start": "2025-01-01",
+                "end": "2025-12-31"
+              }
+            },
+            "per_cell_trend": {
+              "available": false,
+              "reason": "per-cell trend for NASA/VIIRS/002/VNP13A1 failed: EEException: ImageCollection.reduce: Need 2 bands for Reducer.linearFit, <ImageCollection> has 1."
+            },
+            "pixel_sample": {
+              "requested": false,
+              "returned": 0
+            },
+            "attempts": [
+              {
+                "quality_level": "moderate",
+                "timestamps": 230
+              }
+            ],
+            "observations": {
+              "timestamps": 230,
+              "grid_cells_with_data": 117,
+              "sampled_pixels": 0,
+              "missing_timestamps": 0
+            },
+            "quality_detail": {
+              "strictness": "moderate",
+              "applied": true,
+              "rules": [
+                {
+                  "band": "VI_Quality",
+                  "bits": [
+                    0,
+                    1
+                  ],
+                  "accepted_values": [
+                    0,
+                    1
+                  ],
+                  "strictness": "moderate",
+                  "description": "VNP13A1 VI_Quality MODLAND QA bits 0-1. 0 = VI produced, good quality; 1 = produced, check other QA; 2 = probably cloudy; 3 = not produced."
+                }
+              ],
+              "note": "Quality filtering is applied to the imagery before any statistic is computed."
+            },
+            "notes": []
+          }
+        },
+        "trend": {
+          "available": true,
+          "trend_method": "mann_kendall_on_harmonic_residuals",
+          "seasonality": "[object Object]",
+          "units": "index",
+          "observations": 230,
+          "sampleCount": 230,
+          "mann_kendall": {
+            "test": "Mann-Kendall trend test, two-sided, with tie and lag-1 autocorrelation correction",
+            "n": 230,
+            "s": 2305,
+            "s_statistic": 2305,
+            "z": 0.9328484574076885,
+            "p_value": 0.35089821778291946,
+            "trend": "increasing",
+            "direction": "increasing",
+            "verdict": "not statistically significant at the 95% level (p >= 0.05)",
+            "significant_at_95": false,
+            "significant_at_99": false,
+            "lag1_autocorrelation": 0.6437181176578898,
+            "tau": 0.08752610594266186
+          },
+          "sens_slope": {
+            "slope_per_year": 1.4192991947273554e-7,
+            "slope_ci95_per_year": [
+              1.6297492816993667e-9,
+              2.8451089635447055e-7
+            ]
+          },
+          "linear_trend": {
+            "slope_per_year": 0.0000010923026319596602
+          }
+        },
+        "provenance": "earth_engine",
+        "confidence": 0.75,
+        "grounding": {
+          "numbers_checked": 58,
+          "unverified_numbers": [],
+          "grounded": true,
+          "note": "Each number in the answer must equal a computed value, or a correct rounding of one at the precision stated in the answer, allowing only the documented display conversions. Values that merely happen to be close are reported as unverified."
+        },
+        "studyArea": {
+          "label": "Nigeria",
+          "source": "declared offline gazetteer bounding box (not an administrative boundary)",
+          "admin_name": "Nigeria",
+          "country": "Nigeria",
+          "area_km2": 1410563.975,
+          "bounds": {
+            "west": 2.67,
+            "south": 4.27,
+            "east": 14.68,
+            "north": 13.89
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  2.67,
+                  4.27
+                ],
+                [
+                  14.68,
+                  4.27
+                ],
+                [
+                  14.68,
+                  13.89
+                ],
+                [
+                  2.67,
+                  13.89
+                ],
+                [
+                  2.67,
+                  4.27
+                ]
+              ]
+            ]
+          }
+        },
+        "completedAt": "2026-12-01T06:46:34+00:00",
+        "agentIterations": 16,
+        "toolLog": [
+          {
+            "step": 1,
+            "tool": "resolve_region",
+            "parameters": {
+              "label": "Nigeria",
+              "source": "declared offline gazetteer bounding box (not an administrative boundary)",
+              "area_km2": 1410563.975
+            },
+            "ok": true
+          },
+          {
+            "step": 2,
+            "tool": "get_dataset_metadata",
+            "parameters": {
+              "dataset_key": "viirs_ndvi"
+            },
+            "ok": true,
+            "detail": "VIIRS Vegetation Indices 16-Day 500m (VNP13A1.002) - NDVI (NASA/VIIRS/002/VNP13A1), band NDVI"
+          },
+          {
+            "step": 3,
+            "tool": "retrieve_dataset",
+            "parameters": {
+              "dataset_key": "viirs_ndvi",
+              "band": "NDVI",
+              "start_date": "2021-01-01",
+              "end_date": "2025-12-31",
+              "quality_level": "moderate",
+              "grid_cells": 120
+            },
+            "ok": true,
+            "detail": "230 valid timestamps retrieved"
+          },
+          {
+            "step": 4,
+            "tool": "calculate_statistics",
+            "parameters": {
+              "operation": "statistics"
+            },
+            "ok": true
+          },
+          {
+            "step": 5,
+            "tool": "calculate_trend",
+            "parameters": {
+              "operation": "trend"
+            },
+            "ok": true
+          },
+          {
+            "step": 6,
+            "tool": "detect_change",
+            "parameters": {
+              "operation": "change_detection"
+            },
+            "ok": true
+          },
+          {
+            "step": 7,
+            "tool": "generate_time_series",
+            "parameters": {
+              "operation": "monthly_climatology"
+            },
+            "ok": true
+          },
+          {
+            "step": 8,
+            "tool": "generate_map",
+            "parameters": {
+              "filename": "map_study_area.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 9,
+            "tool": "generate_map",
+            "parameters": {
+              "filename": "map_mean.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 10,
+            "tool": "generate_map",
+            "parameters": {
+              "filename": "map_last_year.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 11,
+            "tool": "generate_map",
+            "parameters": {
+              "filename": "map_change.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 12,
+            "tool": "generate_chart",
+            "parameters": {
+              "filename": "chart_timeseries.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 13,
+            "tool": "generate_chart",
+            "parameters": {
+              "filename": "chart_monthly_climatology.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 14,
+            "tool": "generate_chart",
+            "parameters": {
+              "filename": "chart_annual_trend.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 15,
+            "tool": "generate_chart",
+            "parameters": {
+              "filename": "chart_distribution.png"
+            },
+            "ok": true
+          },
+          {
+            "step": 16,
+            "tool": "get_results",
+            "parameters": {
+              "sections": [
+                "change",
+                "distribution",
+                "trend"
+              ]
+            },
+            "ok": true
+          }
+        ]
+      }
+    }
+  ],
+  "archiveManifest": {
+    "includedFiles": [
+      "charts/chart_annual_trend.png",
+      "charts/chart_distribution.png",
+      "charts/chart_monthly_climatology.png",
+      "charts/chart_timeseries.png",
+      "charts/series/annual-aggregation.csv",
+      "charts/series/monthly-climatology.csv",
+      "charts/series/spatial-value-distribution.csv",
+      "datasets/csv/change_detection.csv",
+      "datasets/csv/derived_pixel_sample.csv",
+      "datasets/csv/grid_statistics.csv",
+      "datasets/csv/original_pixel_sample.csv",
+      "datasets/csv/timeseries.csv",
+      "datasets/geojson/analysis_grid.geojson",
+      "datasets/geojson/study_area.geojson",
+      "datasets/geotiff/raster_composite.tif",
+      "datasets/json/analysis_result.json",
+      "datasets/json/analysis_statistics.json",
+      "datasets/json/final_answer.json",
+      "datasets/json/manifest.json",
+      "datasets/manifest.json",
+      "datasets/tables/annual-summary-statistics.csv",
+      "how-climate-change-has-affected-vegetation-yield-over-the-past-5-yea-research-report.pdf",
+      "maps/map_change.png",
+      "maps/map_last_year.png",
+      "maps/map_mean.png",
+      "maps/map_study_area.png"
+    ],
+    "unavailableRemoteFiles": []
+  }
+}
